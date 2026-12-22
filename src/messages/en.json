@@ -26,41 +26,31 @@
       "infrastructure": "IT Infrastructure & Systems",
       "networking": "Networking & Cybersecurity",
       "software": "Software Engineering",
-      "webMobile": "Web & Mobile Solutions"
-    }
+      "webMobile": "Web & Mobile Solutions",
+      "communications": "Communication & Surveillance Systems"
+    },
+    "portfolio": "Portfolio",
+    "articles": "Articles"
   },
   "hero": {
     "badge": "IT & ICT Solutions Partner",
-    "title": "Engineering Reliable Digital Infrastructure.",
+    "title": "SAFE DATA",
     "subtitle": "From intelligent IT infrastructure and secure networks to custom software and digital platforms, SAFE DATA helps businesses build, operate, and scale their technology.",
     "primaryCta": "Explore Our Services",
-    "secondaryCta": "Contact Our Team",
+    "secondaryCta": "Request a Consultation",
     "stats": {
       "services": "Service domains",
-      "servicesValue": "12+",
+      "servicesValue": "30",
       "categories": "Practice areas",
-      "categoriesValue": "4",
-      "languages": "Bilingual delivery",
-      "languagesValue": "EN / FA",
+      "categoriesValue": "5",
       "approach": "Engineering phases",
       "approachValue": "5"
-    },
-    "console": {
-      "systemStatus": "SYSTEM_STATUS",
-      "operational": "OPERATIONAL",
-      "metricServers": "SERVERS",
-      "metricUptime": "UPTIME",
-      "metricThreats": "THREATS",
-      "metricAvgLoad": "AVG LOAD",
-      "nodePrefix": "NODE",
-      "securedTitle": "SECURED",
-      "securedSubtitle": "End-to-end encryption"
     }
   },
   "servicesSection": {
     "eyebrow": "What We Do",
     "title": "End-to-End Technology Solutions",
-    "subtitle": "Four integrated practice areas that cover the full lifecycle of enterprise technology — from physical infrastructure to user-facing applications.",
+    "subtitle": "Five integrated practice areas that cover the full lifecycle of enterprise technology — from physical infrastructure to user-facing applications.",
     "learnMore": "Learn More",
     "viewAll": "View all services"
   },
@@ -99,7 +89,6 @@
     "eyebrow": "Our Approach",
     "title": "A disciplined engineering process, not guesswork",
     "subtitle": "Every engagement follows a clear, accountable process — from understanding your business context to operating the systems we ship.",
-    "phaseLabel": "Phase",
     "steps": {
       "discover": {
         "title": "Discover",
@@ -137,6 +126,63 @@
     },
     "disclaimer": "Technology names are referenced for capability description only and do not imply official partnerships."
   },
+  "portfolioSection": {
+    "eyebrow": "Portfolio",
+    "title": "Work we've delivered",
+    "subtitle": "A look at SAFE DATA projects on site — from structured cabling and containment to rack, server, and network installation.",
+    "viewAll": "View all projects"
+  },
+  "portfolioPage": {
+    "eyebrow": "Portfolio",
+    "title": "Completed projects",
+    "subtitle": "A gallery of SAFE DATA's on-site works: structured cabling, containment, rack and server installation, network assembly, and hardware maintenance."
+  },
+  "articlesPage": {
+    "eyebrow": "Articles",
+    "title": "Notes from the field",
+    "subtitle": "Technical notes on data centers, networks, and workplace infrastructure.",
+    "readArticle": "Read article",
+    "publishedLabel": "Published",
+    "backToArticles": "All articles"
+  },
+  "articles": {
+    "dataCenterInfrastructure": {
+      "title": "Inside Modern Data Center and Network Infrastructure",
+      "excerpt": "A practical tour of the layers that keep enterprise IT running — the facility, the racks, structured cabling, and the operations center that watches over them.",
+      "readingTime": "5 min read",
+      "blocks": {
+        "intro": {
+          "p1": "Every reliable IT environment — from a single-server office to a multi-site enterprise — rests on the same stack of physical layers: a facility that houses the equipment, a cabling system that connects it, and an operations practice that keeps it healthy. When one of those layers is treated as an afterthought, the layers above it inherit the weakness.",
+          "p2": "This article walks through those layers in the order they are actually built: first the facility and its racks, then the structured cabling that ties everything together, then the operations center that watches over the result, and finally the workplace where users meet the network."
+        },
+        "facility": {
+          "heading": "The facility layer: power, cooling, and racks",
+          "p1": "A data center hall is, at its core, a carefully engineered room. Equipment lives in standardized 19-inch racks arranged in rows, with cooling and airflow managed so that hot exhaust and cold supply air never mix. Power is duplicated along the way — uninterruptible power supplies bridge utility dips, and larger facilities add standby generation — so a single electrical fault does not become a service outage.",
+          "p2": "The visible cues in such a hall are meaningful: status LEDs on every server, tidy cable trays above the racks, and clear floor markings. They signal that capacity, airflow, and maintenance access have all been planned rather than improvised."
+        },
+        "cabling": {
+          "heading": "Structured cabling: the nervous system",
+          "p1": "Structured cabling replaces ad-hoc point-to-point wiring with a documented, standards-based topology. International cabling standards such as ISO/IEC 11801 and ANSI/TIA-568 define how horizontal runs, telecommunication rooms, and patching areas fit together, so that a link can be traced, tested, and changed without archaeology.",
+          "p2": "Patch panels and switches sit at the heart of that topology. Keeping terminations labelled and cable runs tidy is not cosmetic: it shortens fault-finding, makes moves and changes predictable, and keeps performance certification — for copper categories or fiber — meaningful."
+        },
+        "operations": {
+          "heading": "Operations: the network operations center",
+          "p1": "Once infrastructure is installed, someone has to watch it. A network operations center (NOC) consolidates monitoring — dashboards for utilization, health, and alerts — onto shared screens so that a team can see the state of many systems at a glance and react to incidents in a coordinated way.",
+          "p2": "Mature operations add process to the tooling: documented runbooks, clear escalation paths, and capacity trending that turns raw graphs into procurement decisions. The goal is not a quiet dashboard; it is a short interval between fault and fix."
+        },
+        "workplace": {
+          "heading": "From data center to desktop",
+          "p1": "The same layered thinking applies at office scale, just in smaller rooms. Containment and trunking protect cable runs, comms cabinets host the patch panels, and ceiling-mounted access points and PoE-powered devices — cameras, sensors, phones — extend the network to every corner of the floor.",
+          "p2": "When that layer is done well, it disappears from the users' view: meetings connect, devices charge and sync, and nobody thinks about the wall sockets. That invisibility is precisely why workplace cabling deserves the same design discipline as a data center hall."
+        },
+        "closing": {
+          "heading": "Design, install, operate",
+          "p1": "Infrastructure succeeds when the three phases are treated as one lifecycle. A well-designed facility is cheap to cable; well-cabled racks are easy to monitor; and a monitored estate is ready for the next expansion. Cutting any corner simply moves the cost downstream.",
+          "p2": "Whether the scope is a server room, a floor of offices, or both, the layers stay the same — and so does the payoff for getting them right."
+        }
+      }
+    }
+  },
   "ctaSection": {
     "eyebrow": "Let's Build Together",
     "title": "Ready to discuss your technology requirements?",
@@ -146,11 +192,11 @@
   },
   "servicesPage": {
     "title": "Services",
-    "subtitle": "Four practice areas covering infrastructure, networking, software, and applications — designed to work together or stand alone.",
+    "subtitle": "Five practice areas covering infrastructure, networking, communication and surveillance systems, software, and applications — designed to work together or independently.",
     "categories": {
       "infrastructure": {
         "name": "IT Infrastructure & Systems",
-        "description": "Server, storage, virtualization, cloud, and DevOps infrastructure engineered for reliability and scale."
+        "description": "Servers, storage, virtualization, cloud, IT equipment supply, and DevOps infrastructure for reliability and scale."
       },
       "networking": {
         "name": "Networking & Cybersecurity",
@@ -163,6 +209,10 @@
       "webMobile": {
         "name": "Web & Mobile Solutions",
         "description": "Corporate websites, web applications, e-commerce, native and cross-platform mobile apps, and UI/UX design."
+      },
+      "communications": {
+        "name": "Communication & Surveillance Systems",
+        "description": "Design and deployment of Voice over IP (VoIP) telephone systems, video surveillance platforms, and CCTV systems."
       }
     }
   },
@@ -174,8 +224,7 @@
       "capabilities": "Key Capabilities",
       "process": "Implementation Process",
       "related": "Related Services",
-      "cta": "Discuss This Service",
-      "phase": "Phase"
+      "cta": "Discuss This Service"
     },
     "process": {
       "step1Title": "Discovery & Scoping",
@@ -206,10 +255,8 @@
       "category": "IT & ICT Solutions",
       "focus": "Focus",
       "focusValue": "Infrastructure · Security · Software",
-      "languages": "Languages",
-      "languagesValue": "EN · FA",
       "practiceAreas": "Practice areas",
-      "practiceAreasValue": "4"
+      "practiceAreasValue": "5"
     },
     "mission": {
       "title": "Mission",
@@ -256,6 +303,10 @@
     "techApproach": {
       "title": "Our approach to technology",
       "body": "Technology choices are reversible; architecture is not. We start with the load profile, the security model, and the operational reality — and let those drive selection of products and tools. We avoid lock-in where it adds cost without value, and we embrace standards-based integration so that each component can be replaced as your business evolves."
+    },
+    "scope": {
+      "title": "Where We Work",
+      "body": "SAFE DATA is ready to provide specialized IT and ICT services to organizations, companies, and businesses across Iran."
     }
   },
   "contactPage": {
@@ -286,8 +337,7 @@
         "phoneInvalid": "Please enter a valid phone number.",
         "categoryRequired": "Please select a service category.",
         "descriptionMin": "Please describe your project (at least 20 characters)."
-      },
-      "disclaimer": "This form is the frontend interface. Submission requires a backend endpoint to be configured (see .env.example)."
+      }
     },
     "info": {
       "title": "Direct contact",
@@ -671,6 +721,45 @@
           "wireframes": "Wireframes and information architecture",
           "prototypes": "Interactive prototypes",
           "designSystem": "Design system and tokens"
+        }
+      },
+      "cctvSystems": {
+        "title": "CCTV & Video Surveillance",
+        "shortDescription": "Video surveillance systems designed and delivered around each site's environment and requirements.",
+        "overview": "Video surveillance can help organizations monitor facilities and improve overall security. SAFE DATA provides consulting, equipment supply, installation, and setup of CCTV systems tailored to the environment and needs of offices, retail, and industrial sites — enabling better oversight and more effective management of the premises.",
+        "challenges": "Poor camera placement, unsuitable equipment, and incorrect configuration can leave important areas uncovered or make recorded footage difficult to access and review.",
+        "solution": "We assess the site and coverage requirements, recommend suitable equipment and camera locations, install and configure the system, and verify recording and viewing functions.",
+        "capabilities": {
+          "assessment": "Site and coverage assessment",
+          "equipment": "CCTV equipment supply",
+          "installation": "Camera installation and setup",
+          "configuration": "System configuration and performance check"
+        }
+      },
+      "voipSystems": {
+        "title": "VoIP Systems",
+        "shortDescription": "IP telephone systems for flexible business communication and call management.",
+        "overview": "Business communication systems play an important role in customer service and daily operations. SAFE DATA provides VoIP solutions that help organizations manage calls through IP-based telephony, with configurations tailored to their size and communication requirements.",
+        "challenges": "Traditional or poorly configured telephone systems can make it difficult to manage calls, extend services, and support changing business needs.",
+        "solution": "We review communication requirements, plan the VoIP setup, configure the required components, and verify that the system works as expected.",
+        "capabilities": {
+          "planning": "Communication requirements assessment",
+          "design": "VoIP system design",
+          "setup": "IP-PBX setup and configuration",
+          "management": "Call features and administration"
+        }
+      },
+      "itEquipmentSupply": {
+        "title": "IT Equipment Supply",
+        "shortDescription": "Networking and IT equipment sourced around project requirements and technical specifications.",
+        "overview": "Choosing the right equipment is an important part of building a reliable IT environment. SAFE DATA helps businesses identify and source IT and networking equipment based on project requirements, technical specifications, compatibility, and available budget.",
+        "challenges": "Choosing equipment without a clear understanding of technical requirements can lead to compatibility issues, unnecessary costs, and infrastructure that does not meet operational needs.",
+        "solution": "We review the intended use and technical requirements, help identify suitable equipment, and coordinate supply in line with the agreed project scope.",
+        "capabilities": {
+          "assessment": "Requirements and technical specification review",
+          "network": "Networking equipment supply",
+          "servers": "Server and infrastructure equipment",
+          "workstations": "Business computing equipment and IT supplies"
         }
       }
     }

@@ -173,10 +173,7 @@ export function ContactForm() {
         />
       </Field>
 
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-xs leading-relaxed text-muted-foreground">
-          {t("disclaimer")}
-        </p>
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-end">
         <Button
           type="submit"
           disabled={isSubmitting}

@@ -8,7 +8,6 @@ import { motion } from "framer-motion";
  * Design intent:
  *  - Uses a sunken surface tone to visually demarcate the header band from
  *    the page body below, with a hairline divider rather than a heavy border.
- *  - Architectural grid masked to fade downward into the body.
  *  - Eyebrow + tight-tracked headline + secondary-weight subtitle establish
  *    hierarchy through typography rather than color or shadow.
  */
@@ -23,10 +22,6 @@ export function PageHeader({
 }) {
   return (
     <section className="relative overflow-hidden border-b border-[var(--divider)] bg-[var(--surface-sunken)]">
-      <div
-        className="absolute inset-0 bg-grid opacity-60 [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]"
-        aria-hidden="true"
-      />
       <div className="container-page relative py-14 md:py-20">
         <motion.div
           initial={{ opacity: 0, y: 12 }}

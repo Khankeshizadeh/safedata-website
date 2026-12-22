@@ -220,7 +220,7 @@
 
   /* Brand tokens in dark
      Note: --brand-deep stays a deep, elevated navy (NOT near-white) because
-     it is always paired with white text (hero console panel + CTA band).
+     it is always paired with white text (CTA band).
      Making it luminous in dark mode would render white text invisible.
      It is slightly lifted from the background (0.185 → 0.255) and given a
      touch more chroma so the CTA band reads as a distinct elevated surface. */
@@ -344,18 +344,48 @@
    Utilities — design-system primitives
    ─────────────────────────────────────────────────────────────────────── */
 @layer utilities {
-  /* Subtle architectural grid — used sparingly as a structural backdrop */
-  .bg-grid {
-    background-image:
-      linear-gradient(to right, var(--divider) 1px, transparent 1px),
-      linear-gradient(to bottom, var(--divider) 1px, transparent 1px);
-    background-size: 56px 56px;
+  /* Hero image scrims — layered contrast for overlaid hero copy.
+     The real hero asset is a bright dusk cityscape, so the tint runs slightly
+     stronger; the directional scrim anchors darker coverage to the inline-start
+     side (text side) and flips for RTL; the bottom scrim protects the stats
+     strip while leaving the branded building in the lower corner visible. */
+  .hero-overlay-tint {
+    background: oklch(0.17 0.05 265 / 0.35);
   }
-  .bg-grid-fine {
-    background-image:
-      linear-gradient(to right, var(--divider) 1px, transparent 1px),
-      linear-gradient(to bottom, var(--divider) 1px, transparent 1px);
-    background-size: 28px 28px;
+  .hero-overlay-start {
+    background: linear-gradient(
+      to right,
+      oklch(0.15 0.05 265 / 0.88) 0%,
+      oklch(0.15 0.05 265 / 0.55) 45%,
+      transparent 76%
+    );
+  }
+  [dir="rtl"] .hero-overlay-start {
+    background: linear-gradient(
+      to left,
+      oklch(0.15 0.05 265 / 0.88) 0%,
+      oklch(0.15 0.05 265 / 0.55) 45%,
+      transparent 76%
+    );
+  }
+  .hero-overlay-bottom {
+    background: linear-gradient(
+      to top,
+      oklch(0.15 0.05 265 / 0.8) 0%,
+      transparent 100%
+    );
+  }
+  /* On narrow viewports copy spans the full width — swap the directional
+     scrim for a vertical gradient so all lines stay readable. */
+  @media (max-width: 767px) {
+    .hero-overlay-start,
+    [dir="rtl"] .hero-overlay-start {
+      background: linear-gradient(
+        to bottom,
+        oklch(0.15 0.05 265 / 0.6) 0%,
+        oklch(0.15 0.05 265 / 0.88) 100%
+      );
+    }
   }
 
   /* Section rhythm — controlled vertical pacing */

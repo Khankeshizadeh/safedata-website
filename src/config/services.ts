@@ -24,12 +24,16 @@ import {
   Apple,
   AppWindow,
   PenTool,
+  PhoneCall,
+  Cctv,
+  PackageCheck,
   type LucideIcon,
 } from "lucide-react";
 
 export type ServiceCategorySlug =
   | "infrastructure"
   | "networking"
+  | "communications"
   | "software"
   | "web-mobile";
 
@@ -75,6 +79,13 @@ export const serviceCategories: ServiceCategory[] = [
     accent: "text-accent-brand",
   },
   {
+    slug: "communications",
+    i18nKey: "servicesPage.categories.communications",
+    navKey: "nav.megaMenu.communications",
+    icon: PhoneCall,
+    accent: "text-accent-brand",
+  },
+  {
     slug: "software",
     i18nKey: "servicesPage.categories.software",
     navKey: "nav.megaMenu.software",
@@ -90,9 +101,10 @@ export const serviceCategories: ServiceCategory[] = [
   },
 ];
 
-// ─── Services (26 items across 4 categories) ──────────────────────────
+// ─── Services (30 items across 5 categories) ──────────────────────────
 export const services: Service[] = [
   // IT Infrastructure & Systems
+  { slug: "it-equipment-supply", category: "infrastructure", icon: PackageCheck, i18nKey: "services.items.itEquipmentSupply", capabilities: ["assessment", "network", "servers", "workstations"] },
   { slug: "server-architecture", category: "infrastructure", icon: Server, i18nKey: "services.items.serverArchitecture", capabilities: ["rack", "capacity", "redundancy", "firmware"] },
   { slug: "server-administration", category: "infrastructure", icon: Terminal, i18nKey: "services.items.serverAdministration", capabilities: ["linux", "windows", "patching", "automation"] },
   { slug: "virtualization", category: "infrastructure", icon: Layers, i18nKey: "services.items.virtualization", capabilities: ["vmware", "kvm", "migration", "snapshotting"] },
@@ -109,6 +121,10 @@ export const services: Service[] = [
   { slug: "network-monitoring", category: "networking", icon: MonitorDot, i18nKey: "services.items.networkMonitoring", capabilities: ["metrics", "alerting", "uptime", "dashboards"] },
   { slug: "security-assessment", category: "networking", icon: ScanSearch, i18nKey: "services.items.securityAssessment", capabilities: ["audit", "vulnerability", "penTest", "report"] },
   { slug: "access-control", category: "networking", icon: KeyRound, i18nKey: "services.items.accessControl", capabilities: ["rbac", "mfa", "sso", "auditLog"] },
+
+  // Communication & Surveillance Systems
+  { slug: "voip-systems", category: "communications", icon: PhoneCall, i18nKey: "services.items.voipSystems", capabilities: ["planning", "design", "setup", "management"] },
+  { slug: "cctv-systems", category: "communications", icon: Cctv, i18nKey: "services.items.cctvSystems", capabilities: ["assessment", "equipment", "installation", "configuration"] },
 
   // Software Engineering
   { slug: "custom-software-development", category: "software", icon: Code2, i18nKey: "services.items.customSoftwareDevelopment", capabilities: ["discovery", "architecture", "engineering", "delivery"] },

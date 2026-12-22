@@ -198,7 +198,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               label={tDetail("labels.process")}
             >
               <ol className="relative space-y-5 border-s-2 border-border ps-6">
-                {processSteps.map((step, idx) => {
+                {processSteps.map((step) => {
                   const Icon = step.icon;
                   return (
                     <li key={step.titleKey} className="relative">
@@ -208,10 +208,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                       >
                         <Icon className="h-3.5 w-3.5 text-accent-brand" />
                       </span>
-                      <span className="font-numeric text-[10px] uppercase tracking-wider text-[var(--text-muted)]">
-                        {tDetail("labels.phase")} {String(idx + 1).padStart(2, "0")}
-                      </span>
-                      <h4 className="mt-0.5 text-base font-semibold text-foreground">
+                      <h4 className="text-base font-semibold text-foreground">
                         {tDetail(`process.${step.titleKey}`)}
                       </h4>
                       <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
@@ -234,7 +231,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                     <service.icon className="h-5 w-5" aria-hidden="true" />
                   </span>
                   <div>
-                    <div className="font-numeric text-xs uppercase tracking-wider text-[var(--text-muted)]">
+                    <div className="text-xs uppercase tracking-wider text-[var(--text-muted)]">
                       {tNav(`megaMenu.${category.slug === "web-mobile" ? "webMobile" : category.slug}`)}
                     </div>
                     <div className="text-sm font-semibold text-foreground">
@@ -254,7 +251,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               {/* Related services */}
               {relatedWithTitles.length > 0 && (
                 <div className="rounded-xl border border-[var(--divider)] bg-[var(--surface)] p-5">
-                  <h3 className="font-numeric text-xs font-semibold uppercase tracking-wider text-accent-brand">
+                  <h3 className="text-xs font-semibold uppercase tracking-wider text-accent-brand">
                     {tDetail("labels.related")}
                   </h3>
                   <ul className="mt-3 space-y-2">

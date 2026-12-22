@@ -28,6 +28,7 @@ const ITEMS = [
  * a single shared surface, separated by hairline dividers (a 3×2 grid with
  * border-collapse). This reads as one structured matrix rather than six
  * isolated components — reinforcing the "integrated practice" message.
+ * Each item leads with its icon and title; no artificial index numbers.
  */
 export function WhySection() {
   const t = useTranslations("whySection");
@@ -41,7 +42,7 @@ export function WhySection() {
       />
 
       <div className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-[var(--divider)] bg-[var(--divider)] sm:grid-cols-2 lg:grid-cols-3">
-        {ITEMS.map((item, idx) => {
+        {ITEMS.map((item) => {
           const Icon = item.icon;
           return (
             <motion.article
@@ -49,15 +50,12 @@ export function WhySection() {
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.4, delay: idx * 0.05 }}
+              transition={{ duration: 0.4 }}
               className="group relative bg-[var(--surface)] p-6 transition-colors hover:bg-[var(--surface-elevated)]"
             >
               <div className="flex items-center gap-3">
                 <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent-brand/10 text-accent-brand transition-colors group-hover:bg-accent-brand group-hover:text-[var(--accent-foreground)]">
                   <Icon className="h-5 w-5" aria-hidden="true" />
-                </span>
-                <span className="font-numeric text-xs uppercase tracking-wider text-[var(--text-muted)]">
-                  {String(idx + 1).padStart(2, "0")}
                 </span>
               </div>
               <h3 className="mt-5 text-lg font-semibold text-foreground">

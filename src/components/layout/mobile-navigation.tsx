@@ -19,7 +19,7 @@ import {
 } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { Menu, ArrowRight, ChevronDown } from "lucide-react";
-import { Logo, LogoMark } from "./logo";
+import { Logo } from "./logo";
 import { LanguageSwitcher } from "./language-switcher";
 import { ThemeToggle } from "@/components/theme/theme-toggle";
 import { mainNav } from "@/config/navigation";
@@ -154,9 +154,11 @@ export function MobileNavigation() {
               </AccordionItem>
             </Accordion>
 
-            {/* About + Contact */}
+            {/* Portfolio + Articles + About + Contact */}
             {mainNav
-              .filter((item) => ["about", "contact"].includes(item.href))
+              .filter((item) =>
+                ["portfolio", "articles", "about", "contact"].includes(item.href),
+              )
               .map((item) => (
                 <SheetClose asChild key={item.labelKey}>
                   <Link
@@ -178,7 +180,6 @@ export function MobileNavigation() {
         <div className="border-t border-border px-5 py-4">
           <div className="mb-3 flex items-center justify-between gap-2">
             <span className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-              <LogoMark className="me-1.5 inline-block h-4 w-4 align-text-bottom" />
               {t("brand.name")}
             </span>
             <div className="flex items-center gap-1">

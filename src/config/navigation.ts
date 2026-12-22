@@ -19,6 +19,8 @@ export type NavMegaMenuItem = NavItem & {
 export const mainNav: NavItem[] = [
   { labelKey: "nav.home", href: "" },
   { labelKey: "nav.services", href: "services" },
+  { labelKey: "nav.portfolio", href: "portfolio" },
+  { labelKey: "nav.articles", href: "articles" },
   { labelKey: "nav.about", href: "about" },
   { labelKey: "nav.contact", href: "contact" },
 ];

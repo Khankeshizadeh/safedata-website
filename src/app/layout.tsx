@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   authors: [{ name: "SAFE DATA" }],
   creator: "SAFE DATA",
   icons: {
-    icon: "/logo.svg",
+    icon: { url: "/logo.svg", type: "image/svg+xml" },
   },
   openGraph: {
     title: "SAFE DATA",

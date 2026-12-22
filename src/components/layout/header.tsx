@@ -95,13 +95,19 @@ export function Header() {
                     sideOffset={8}
                   >
                     <div className="grid grid-cols-2 gap-2">
-                      {serviceCategories.map((cat) => {
+                      {serviceCategories.map((cat, catIdx) => {
                         const CatIcon = cat.icon;
                         const servicesInCat = getServicesByCategory(cat.slug);
                         return (
                           <div
                             key={cat.slug}
-                            className="rounded-lg p-2 transition-colors hover:bg-secondary/60"
+                            className={cn(
+                              "rounded-lg p-2 transition-colors hover:bg-secondary/60",
+                              // Keep the panel balanced with an odd category count
+                              catIdx === serviceCategories.length - 1 &&
+                                serviceCategories.length % 2 === 1 &&
+                                "col-span-2",
+                            )}
                           >
                             <DropdownMenuLabel className="flex items-center gap-2 px-1 text-sm font-semibold">
                               <CatIcon

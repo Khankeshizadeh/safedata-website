@@ -1,0 +1,716 @@
+{
+  "meta": {
+    "siteName": "SAFE DATA",
+    "defaultTitle": "SAFE DATA — IT & ICT Solutions",
+    "titleTemplate": "%s | SAFE DATA",
+    "defaultDescription": "Shahriar Communications Development, operating under the SAFE DATA brand, provides network design and implementation, cybersecurity, IT equipment, VoIP systems, CCTV, and website and application development.",
+    "keywords": "Shahriar Communications Development, SAFE DATA, IT solutions, ICT solutions, computer networking, network design, network implementation, network support, network security, cybersecurity, IT equipment, VoIP, CCTV, website development, mobile app development"
+  },
+  "brand": {
+    "name": "SAFE DATA",
+    "tagline": "Your Trusted Technology Partner"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "servicesOverview": "Services Overview",
+    "exploreServices": "Explore Our Services",
+    "contactTeam": "Contact Our Team",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More",
+    "viewAllServices": "View All Services",
+    "mobileMenu": "Mobile navigation",
+    "megaMenu": {
+      "infrastructure": "IT Infrastructure & Equipment",
+      "networking": "Networking & Cybersecurity",
+      "software": "Software Development",
+      "webMobile": "Website & Application Development",
+      "communications": "Communication & Surveillance Systems"
+    }
+  },
+  "hero": {
+    "badge": "IT & ICT Solutions Company",
+    "title": "Engineering Reliable Digital Infrastructure.",
+    "subtitle": "From intelligent IT infrastructure and secure networks to custom software and digital platforms, SAFE DATA helps businesses build, operate, and scale their technology.",
+    "primaryCta": "Explore Our Services",
+    "secondaryCta": "Request a Consultation",
+    "stats": {
+      "services": "Core services",
+      "servicesValue": "6+",
+      "categories": "Service areas",
+      "categoriesValue": "5",
+      "languages": "Website languages",
+      "languagesValue": "EN / FA",
+      "approach": "Project phases",
+      "approachValue": "5"
+    },
+    "console": {}
+  },
+  "servicesSection": {
+    "eyebrow": "Our Services",
+    "title": "Comprehensive IT Solutions",
+    "subtitle": "Our six core service areas address the infrastructure, communication, security, and digital needs of businesses.",
+    "learnMore": "Learn More",
+    "viewAll": "View all services"
+  },
+  "whySection": {
+    "eyebrow": "Why SAFE DATA?",
+    "title": "Technology shaped around real business needs",
+    "subtitle": "We take an integrated approach to infrastructure, security, equipment, and software to deliver practical, dependable solutions aligned with each organization’s goals.",
+    "items": {
+      "endToEnd": {
+        "title": "Integrated Technology Services",
+        "description": "From network design and equipment supply to communication, security, and software solutions, we consider your business technology needs as a connected whole."
+      },
+      "securityFirst": {
+        "title": "Security in Every Solution",
+        "description": "We treat information and infrastructure security as an essential part of technology design and implementation."
+      },
+      "scalable": {
+        "title": "Ready for Future Growth",
+        "description": "We recommend solutions based on your organization’s current environment, operational needs, scale, and plans for growth."
+      },
+      "customized": {
+        "title": "A Thoughtful, Responsible Approach",
+        "description": "Before recommending a solution, we take the time to understand your organization and its needs, so technology choices are based on real requirements."
+      },
+      "support": {
+        "title": "Ongoing Support",
+        "description": "Alongside design and implementation, we consider technical support and responsiveness essential to keeping your infrastructure working effectively."
+      },
+      "integrated": {
+        "title": "Performance and Reliability",
+        "description": "Our goal is to create secure, stable, and efficient infrastructure that supports your day-to-day operations and future business growth."
+      }
+    }
+  },
+  "approachSection": {
+    "eyebrow": "Our Approach",
+    "title": "From understanding your needs to implementation and support",
+    "subtitle": "Every project begins with understanding your organization and its requirements, then moves through solution design, careful implementation, verification, and ongoing support.",
+    "phaseLabel": "Phase",
+    "steps": {
+      "discover": {
+        "title": "Understand",
+        "description": "We learn about your goals, operational needs, current environment, and constraints."
+      },
+      "analyze": {
+        "title": "Assess & Analyze",
+        "description": "We assess the current situation and identify technical requirements and challenges."
+      },
+      "design": {
+        "title": "Select & Design a Solution",
+        "description": "We design a proposed solution that fits your needs, budget, and future plans."
+      },
+      "implement": {
+        "title": "Implement & Deploy",
+        "description": "We implement and deploy the agreed solution in line with sound technical practices."
+      },
+      "optimize": {
+        "title": "Test & Support",
+        "description": "We verify that the solution works as intended and, where agreed, continue with support and improvements."
+      }
+    }
+  },
+  "techSection": {
+    "eyebrow": "Technology",
+    "title": "The right technology for the job",
+    "subtitle": "For every project, technologies and equipment are selected based on technical requirements, implementation conditions, and the organization's goals.",
+    "categories": {
+      "infrastructure": "Infrastructure & Virtualization",
+      "networking": "Networking & Security",
+      "cloud": "Cloud & Platforms",
+      "data": "Data & Storage",
+      "development": "Development",
+      "mobile": "Mobile"
+    },
+    "disclaimer": "Technology names are provided for descriptive purposes and do not imply official partnerships."
+  },
+  "ctaSection": {
+    "eyebrow": "Start a Partnership",
+    "title": "Looking for the right technology solution for your business?",
+    "subtitle": "Tell us about your organization’s needs or technical challenges. We’ll start a conversation to understand the situation and explore a suitable solution.",
+    "primaryCta": "Request a Consultation",
+    "secondaryCta": "Explore Our Services"
+  },
+  "servicesPage": {
+    "title": "SAFE DATA Services",
+    "subtitle": "IT and ICT services for organizations, companies, and businesses — available individually or as part of an integrated solution.",
+    "categories": {
+      "infrastructure": {
+        "name": "IT Infrastructure & Equipment",
+        "description": "Supply of IT and networking equipment, infrastructure setup, server services, and technical support tailored to your organization’s needs."
+      },
+      "networking": {
+        "name": "Networking & Cybersecurity",
+        "description": "Design, implementation, and support of computer networks, infrastructure hardening, and cybersecurity solutions."
+      },
+      "software": {
+        "name": "Software Development",
+        "description": "Design and development of custom software, enterprise systems, backends, APIs, and database architecture."
+      },
+      "webMobile": {
+        "name": "Website & Application Development",
+        "description": "Design and development of digital solutions focused on business needs, user experience, performance, and maintainability."
+      },
+      "communications": {
+        "name": "Communication & Surveillance Systems",
+        "description": "Design and deployment of Voice over IP (VoIP) telephone systems, video surveillance platforms, and CCTV systems."
+      }
+    }
+  },
+  "serviceDetail": {
+    "labels": {
+      "overview": "Overview",
+      "challenges": "Business Challenges",
+      "solution": "Our Solution",
+      "capabilities": "Key Capabilities",
+      "process": "Implementation Process",
+      "related": "Related Services",
+      "cta": "Discuss This Service",
+      "phase": "Phase"
+    },
+    "process": {
+      "step1Title": "Discovery & Scoping",
+      "step1Desc": "We document your requirements, environment, and constraints before making technical decisions.",
+      "step2Title": "Design & Validation",
+      "step2Desc": "We design and validate the proposed solution in the context of your organization and its needs.",
+      "step3Title": "Controlled Implementation",
+      "step3Desc": "We implement the solution in stages, with appropriate rollback points, configuration management, and documentation.",
+      "step4Title": "Verification & Handover",
+      "step4Desc": "We verify the result against agreed criteria, document operating procedures, and hand over the necessary technical knowledge.",
+      "step5Title": "Optimization & Support",
+      "step5Desc": "We monitor and maintain the solution, making improvements where needed and agreed."
+    },
+    "notFound": {
+      "title": "Service not found",
+      "description": "The service you are looking for does not exist or has been moved.",
+      "back": "Back to all services"
+    }
+  },
+  "aboutPage": {
+    "title": "About Shahriar Communications Development",
+    "subtitle": "SAFE DATA — Your Trusted Technology Partner.",
+    "intro": {
+      "title": "About the Company",
+      "body": "Shahriar Communications Development, operating under the SAFE DATA brand, began its activities in 1401 (2022–2023) with the aim of providing modern, specialized IT and ICT solutions. At SAFE DATA, we focus on the design, implementation, and support of network and IT infrastructure to help create a secure, stable, and efficient foundation for businesses and organizations. Our services include computer network design and implementation, network and cybersecurity, IT equipment supply, VoIP telephone systems, CCTV installation and setup, and website and application development. We believe information technology is more than a tool for daily operations; it is one of the foundations of growth, development, and success for modern businesses. That is why we work to make technology more effective through solutions tailored to each organization’s needs."
+    },
+    "sidebar": {
+      "category": "IT & ICT Solutions",
+      "focus": "Areas of Focus",
+      "focusValue": "Networking · Security · Equipment · Software",
+      "languages": "Languages",
+      "languagesValue": "EN · FA",
+      "practiceAreas": "Core Service Areas",
+      "practiceAreasValue": "6"
+    },
+    "mission": {
+      "title": "Mission",
+      "body": "To help businesses and organizations make effective use of information technology through the design, implementation, and support of secure, reliable infrastructure tailored to their needs."
+    },
+    "vision": {
+      "title": "Vision",
+      "body": "To become a trusted technology partner for businesses as they adopt and use technology, guided by expertise, responsibility, and solutions that support sustainable growth."
+    },
+    "values": {
+      "title": "Our Values",
+      "subtitle": "The principles that guide the way we design, implement, and support technology solutions.",
+      "items": {
+        "engineeringRigor": {
+          "title": "Engineering Discipline",
+          "description": "We make decisions based on evidence and sound design, not habit or hype."
+        },
+        "securityFirst": {
+          "title": "Security by Design",
+          "description": "Security is built into the solution from the start — not treated as an afterthought or a checklist."
+        },
+        "honesty": {
+          "title": "Honest Communication",
+          "description": "We offer clear, candid recommendations, including guidance on what may not be necessary."
+        },
+        "ownership": {
+          "title": "Operational Responsibility",
+          "description": "We aim to deliver systems that can be operated and maintained, with documentation as part of the handover."
+        },
+        "pragmatism": {
+          "title": "Practical Technology Choices",
+          "description": "We choose tools based on the problem and project requirements, not marketing or unnecessary complexity."
+        },
+        "longTerm": {
+          "title": "Long-Term Thinking",
+          "description": "We aim for solutions that remain practical and maintainable over time, not just impressive in an initial demo."
+        }
+      }
+    },
+    "philosophy": {
+      "title": "Our View of Technology",
+      "body": "We believe information technology is more than a collection of equipment and software. It is an essential foundation for business continuity, effective communication, information security, and growth. That is why we consider each organization’s real needs before selecting or implementing a solution, aiming for results that meet those needs in performance, security, reliability, and future adaptability."
+    },
+    "techApproach": {
+      "title": "How We Deliver Our Services",
+      "body": "SAFE DATA’s approach is built around understanding requirements, assessing the current environment, recommending a suitable solution, implementing it carefully, and providing support. We aim to select equipment and technologies according to each project’s needs and technical specifications — not simply by brand name or unnecessary complexity."
+    },
+    "scope": {
+      "title": "Where We Work",
+      "body": "Shahriar Communications Development, under the SAFE DATA brand, is ready to provide specialized IT and ICT services to organizations, companies, and businesses across Iran."
+    }
+  },
+  "contactPage": {
+    "title": "Contact SAFE DATA",
+    "subtitle": "Get in touch for a consultation, a review of your technical requirements, or more information about SAFE DATA’s services.",
+    "form": {
+      "title": "Send us a message",
+      "fullName": "Full name",
+      "fullNamePlaceholder": "Your full name",
+      "company": "Company name",
+      "companyPlaceholder": "Company (optional)",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "phone": "Phone number",
+      "phonePlaceholder": "+98 ...",
+      "serviceCategory": "Service category",
+      "serviceCategoryPlaceholder": "Select a category",
+      "projectDescription": "Project description",
+      "projectDescriptionPlaceholder": "Briefly describe your goals, current stack, and timeline.",
+      "submit": "Send message",
+      "submitting": "Sending...",
+      "successTitle": "Message received",
+      "successDescription": "Thank you. We’ve received your request and will contact you using the details you provided after reviewing it.",
+      "sendAnother": "Send another message",
+      "errors": {
+        "fullNameMin": "Please enter your full name (at least 2 characters).",
+        "emailInvalid": "Please enter a valid email address.",
+        "phoneInvalid": "Please enter a valid phone number.",
+        "categoryRequired": "Please select a service category.",
+        "descriptionMin": "Please describe your project (at least 20 characters)."
+      },
+      "disclaimer": "To enable form submissions, a connection to a backend endpoint or form service is required."
+    },
+    "info": {
+      "title": "Direct contact",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "addressLabel": "Office",
+      "hoursLabel": "Hours",
+      "hoursValue": "By appointment",
+      "socialLabel": "Follow us"
+    }
+  },
+  "footer": {
+    "about": "Shahriar Communications Development, operating under the SAFE DATA brand, provides network design and implementation, cybersecurity, IT equipment supply, communication and surveillance solutions, and website and application development.",
+    "servicesTitle": "Services",
+    "companyTitle": "Company",
+    "contactTitle": "Contact",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "languageSwitcher": {
+    "label": "Language",
+    "en": "English",
+    "fa": "فارسی"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong.",
+    "back": "Back",
+    "close": "Close",
+    "scrollToTop": "Scroll to top"
+  },
+  "services": {
+    "items": {
+      "serverArchitecture": {
+        "title": "Server Architecture",
+        "shortDescription": "Design and sizing of reliable server platforms — from single-node deployments to multi-rack clusters.",
+        "overview": "Server architecture is the load-bearing layer underneath every business system. We design, size, and validate server platforms for the workloads they actually carry — accounting for peak load, failure domains, expansion, and operational cost. Every architecture decision is documented so the system can be operated, audited, and extended by engineers who did not build it.",
+        "challenges": "Many organizations operate server fleets that grew organically — different vendors, different generations, inconsistent firmware, and no clear capacity envelope. The result is unpredictable performance under load, hidden single points of failure, and silent underutilization that wastes budget.",
+        "solution": "We perform a workload assessment, produce a documented architecture (compute, memory, storage, network, redundancy), and validate sizing against realistic peak scenarios. We standardize on a small number of supported platforms per role and define firmware and BIOS baselines that are reproducible.",
+        "capabilities": {
+          "rack": "Rack, power, and cooling planning",
+          "capacity": "Capacity sizing against peak load",
+          "redundancy": "Redundancy and failure-domain mapping",
+          "firmware": "Firmware and BIOS baselines"
+        }
+      },
+      "serverAdministration": {
+        "title": "Linux & Windows Server Administration",
+        "shortDescription": "Configuration, hardening, patching, and operational management of Linux and Windows Server fleets.",
+        "overview": "Server administration is where engineering discipline meets daily reality. We administer Linux and Windows Server fleets with configuration management, security hardening, scheduled patching, and verified backups. We treat every server as a production asset — including its documentation, monitoring, and recovery plan.",
+        "challenges": "Unmanaged or ad-hoc server administration creates drift — configuration that differs across hosts, missing patches, ad-hoc user accounts, and no consistent baseline. Drift makes incidents harder to diagnose and recovery slower.",
+        "solution": "We apply a hardened baseline per OS role via configuration management (Ansible or PowerShell DSC), schedule patching windows aligned to your business calendar, and maintain a configuration registry so every host can be rebuilt from definitions.",
+        "capabilities": {
+          "linux": "Linux distribution hardening",
+          "windows": "Windows Server baseline and GPO",
+          "patching": "Scheduled patching windows",
+          "automation": "Configuration-as-code (Ansible, DSC)"
+        }
+      },
+      "virtualization": {
+        "title": "Virtualization",
+        "shortDescription": "Hypervisor deployment, VM lifecycle, migration, and resource governance for VMware, KVM, and Hyper-V.",
+        "overview": "Virtualization is the foundation of modern infrastructure efficiency. We deploy and operate hypervisor platforms, design VM templates, define resource policies, and migrate workloads between hosts and clusters with minimal disruption. Our focus is on consolidation without sacrificing performance or resilience.",
+        "challenges": "Virtualization sprawl — untracked VMs, over-provisioned resources, orphaned disks — quietly inflates cost and complicates recovery. Without governance, virtualization becomes a liability instead of an asset.",
+        "solution": "We establish VM lifecycle policies, right-size allocations based on observed metrics, implement snapshotting and replication strategies, and provide migration playbooks (P2V, V2V, cross-hypervisor) with documented rollback points.",
+        "capabilities": {
+          "vmware": "VMware vSphere / vCenter",
+          "kvm": "KVM / libvirt clusters",
+          "migration": "P2V, V2V, cross-hypervisor migration",
+          "snapshotting": "Snapshot and replication strategy"
+        }
+      },
+      "cloudInfrastructure": {
+        "title": "Cloud Infrastructure",
+        "shortDescription": "Public, private, and hybrid cloud architecture with cost governance and infrastructure-as-code.",
+        "overview": "Cloud infrastructure extends your data center into elastic, on-demand capacity. We design cloud architectures on AWS, Azure, and private clouds — defining account structure, networking, identity, cost controls, and deployment pipelines so the cloud behaves like infrastructure you actually own, not a billing surprise waiting to happen.",
+        "challenges": "Cloud adoption without governance leads to bill shock, opaque dependencies, and vendor lock-in. Many teams lift-and-shift workloads that then run inefficiently and cost more than the on-prem systems they replaced.",
+        "solution": "We implement infrastructure-as-code (Terraform / Pulumi), define cost budgets and alerting, design landing zones with proper network segmentation and IAM boundaries, and provide a migration path that prioritizes right-sizing over raw lift-and-shift.",
+        "capabilities": {
+          "iaas": "AWS / Azure landing zones",
+          "hybrid": "Hybrid cloud connectivity",
+          "cost": "Cost governance and budgets",
+          "iac": "Infrastructure-as-code (Terraform)"
+        }
+      },
+      "storageSolutions": {
+        "title": "Storage Solutions",
+        "shortDescription": "SAN, NAS, and object storage design with tiering, deduplication, and replication.",
+        "overview": "Storage is where performance, capacity, and cost intersect. We design storage platforms — block (SAN), file (NAS), and object — with tiering policies that move cold data off expensive media, deduplication and compression to stretch capacity, and replication to protect against site loss.",
+        "challenges": "Storage grows silently — until it does not, and then it fails loudly. Most organizations discover storage problems only when latency spikes or a volume fills. Tiering is rarely used; backups are rarely tested against real restore scenarios.",
+        "solution": "We design tiered storage architectures, implement capacity monitoring with predictive alerting, deploy replication for disaster recovery, and document recovery procedures that are tested quarterly.",
+        "capabilities": {
+          "san": "SAN design (iSCSI, FC)",
+          "nas": "NAS and file services",
+          "tiering": "Automated tiering policies",
+          "replication": "Synchronous and async replication"
+        }
+      },
+      "backupDisasterRecovery": {
+        "title": "Backup & Disaster Recovery",
+        "shortDescription": "Backup strategy, RPO/RTO design, recovery testing, and full DR runbooks.",
+        "overview": "Backups that have not been restored are aspirations, not backups. We design backup and disaster recovery programs with defined RPO and RTO targets, multi-tier retention, encrypted offsite copies, and — critically — scheduled restore testing so recovery is a practiced operation, not a hope.",
+        "challenges": "Backup systems fail silently — corrupted snapshots, expired credentials, unreachable offsite targets. Many organizations discover this only during an incident, when it is too late.",
+        "solution": "We implement the 3-2-1 backup rule (3 copies, 2 media, 1 offsite), define RPO/RTO per workload, automate restore tests, and produce DR runbooks with assigned owners and quarterly drill schedules.",
+        "capabilities": {
+          "321": "3-2-1 backup strategy",
+          "rpoRto": "RPO/RTO design per workload",
+          "testing": "Scheduled restore testing",
+          "restore": "Documented recovery runbooks"
+        }
+      },
+      "devopsInfrastructure": {
+        "title": "DevOps Infrastructure",
+        "shortDescription": "CI/CD pipelines, infrastructure-as-code, containerization, and observability stack.",
+        "overview": "DevOps infrastructure is what turns code into running systems safely and repeatedly. We build CI/CD pipelines, containerization platforms, infrastructure-as-code repositories, and observability stacks (logs, metrics, traces) so engineering teams can ship changes with confidence and operations can see what is actually happening.",
+        "challenges": "Most teams have a 'CI/CD pipeline' that is actually a deploy script with a green button. Promotions are manual, rollbacks are aspirational, and observability is whatever the on-call engineer can scrape together at 3am.",
+        "solution": "We build pipeline-driven delivery (build, test, scan, promote, deploy) with automatic rollback on health-check failure, infrastructure-as-code with policy gates, and a unified observability stack (Prometheus, Grafana, Loki, OpenTelemetry) wired to on-call alerting.",
+        "capabilities": {
+          "ci": "CI pipelines (build, test, scan)",
+          "cd": "CD with progressive delivery",
+          "iac": "Infrastructure-as-code repo",
+          "observability": "Observability stack (metrics, logs, traces)"
+        }
+      },
+      "networkDesign": {
+        "title": "Network Design, Implementation & Support",
+        "shortDescription": "Computer networks designed and deployed around the needs and structure of each organization.",
+        "overview": "A computer network is one of the most critical infrastructures of any organization or business. Sound design and proper implementation play a major role in productivity, fast information exchange, and operational continuity. SAFE DATA provides network design, deployment, expansion, and support services based on each business's technical and operational requirements — with the goal of a standard, stable, secure, and scalable foundation.",
+        "challenges": "A network that does not match the organization's needs, unprofessional cabling, unsuitable equipment, and missing documentation can cause disruption, reduced performance, difficult troubleshooting, and higher maintenance costs.",
+        "solution": "We first assess the organization's current situation and requirements; then design the network, select equipment, implement and deploy it, and — where agreed — provide ongoing technical support.",
+        "capabilities": {
+          "topology": "Network structure and topology design",
+          "segmentation": "Network segmentation and configuration",
+          "capacity": "Capacity and connectivity assessment",
+          "documentation": "Network documentation and support"
+        }
+      },
+      "lanWanArchitecture": {
+        "title": "LAN/WAN Architecture",
+        "shortDescription": "Core, distribution, and access layer design with routing and high availability.",
+        "overview": "LAN and WAN architecture define how traffic moves inside a site and between sites. We design hierarchical networks (core, distribution, access) with proper redundancy, routing protocols, and traffic engineering — sized for today and extensible for tomorrow.",
+        "challenges": "Flat networks are fast until they fail. Lack of hierarchy makes outage scoping impossible, and lack of redundancy means a single switch failure takes down a floor.",
+        "solution": "We design hierarchical LAN/WAN architectures with redundant core/distribution layers, proper routing protocol selection (OSPF, BGP), QoS policies, and documented failover behavior.",
+        "capabilities": {
+          "core": "Core layer design",
+          "distribution": "Distribution and aggregation",
+          "access": "Access layer and edge",
+          "routing": "Routing protocols (OSPF, BGP)"
+        }
+      },
+      "firewallConfiguration": {
+        "title": "Firewall Configuration",
+        "shortDescription": "Next-gen firewall deployment, policy design, IDS/IPS, and high availability.",
+        "overview": "Firewalls are the controlled perimeter of your network. We deploy and configure next-generation firewalls with explicit allow-list policies, intrusion detection and prevention, application-aware filtering, and high-availability pairs so a single appliance failure does not become a security incident.",
+        "challenges": "Firewalls configured with 'allow any to any' are not firewalls. Many organizations inherit permissive rulesets from predecessors and never prune them, leaving the perimeter effectively open.",
+        "solution": "We audit existing rules, design a least-privilege policy model, deploy IDS/IPS with tuned signatures, and configure HA pairs with synchronized state. We document every rule with a business justification.",
+        "capabilities": {
+          "policies": "Least-privilege policy design",
+          "idsIps": "IDS/IPS deployment and tuning",
+          "inspection": "Deep packet inspection",
+          "ha": "High-availability pairs"
+        }
+      },
+      "vpnSolutions": {
+        "title": "VPN Solutions",
+        "shortDescription": "Site-to-site, remote access, and zero-trust VPN with strong encryption.",
+        "overview": "VPNs extend your network securely across untrusted transport. We design site-to-site VPNs for office-to-office and office-to-cloud connectivity, remote-access VPNs for distributed teams, and zero-trust architectures that replace flat network access with per-session authorization.",
+        "challenges": "Legacy VPN architectures grant broad network access on a single authentication. Once a laptop is compromised, the entire network is reachable. This is the opposite of secure.",
+        "solution": "We deploy VPN solutions with strong encryption (WireGuard, IPsec, modern TLS), implement MFA at the gateway, segment access per user role, and provide a migration path to zero-trust architecture where appropriate.",
+        "capabilities": {
+          "siteToSite": "Site-to-site VPN (IPsec, WireGuard)",
+          "remote": "Remote-access VPN with MFA",
+          "zeroTrust": "Zero-trust access architecture",
+          "encryption": "Strong encryption and key rotation"
+        }
+      },
+      "networkMonitoring": {
+        "title": "Network Monitoring",
+        "shortDescription": "Metrics collection, alerting, uptime dashboards, and latency baselining.",
+        "overview": "You cannot operate what you cannot see. We deploy network monitoring stacks that collect metrics (bandwidth, latency, packet loss, error rates), raise alerts on anomalies, and produce dashboards that show the network as it actually behaves — not as it is assumed to.",
+        "challenges": "Most networks have SNMP polling that nobody looks at and ping scripts that email a mailbox nobody monitors. Outages are noticed when a user complains — the worst possible detection system.",
+        "solution": "We deploy a unified monitoring stack (Prometheus, Grafana, SNMP exporters, synthetic probes), define SLO-based alerting with escalation paths, and produce operational dashboards that cover availability, performance, and capacity trends.",
+        "capabilities": {
+          "metrics": "Metrics collection (SNMP, flow, probes)",
+          "alerting": "SLO-based alerting and escalation",
+          "uptime": "Uptime and availability dashboards",
+          "dashboards": "Capacity and latency baselines"
+        }
+      },
+      "securityAssessment": {
+        "title": "Network & Cybersecurity",
+        "shortDescription": "Security solutions to help protect business networks and information.",
+        "overview": "As businesses rely more heavily on information technology, protecting information and digital infrastructure has become increasingly important. SAFE DATA provides network security and cybersecurity solutions to help organizations protect their communication and information systems against threats and unauthorized access. Our approach considers security alongside network performance and reliability.",
+        "challenges": "Uncontrolled access, unsuitable security configurations, outdated equipment, and the absence of clear information-protection policies can increase the risk of disruption or unauthorized access.",
+        "solution": "We review the existing environment and the organization’s security requirements, then recommend and implement appropriate improvements to configuration, access control, and infrastructure protection based on the agreed project scope.",
+        "capabilities": {
+          "audit": "Network security review",
+          "vulnerability": "Identification of weaknesses and vulnerabilities",
+          "penTest": "Security assessment appropriate to the project scope",
+          "report": "Technical findings and recommended improvements"
+        }
+      },
+      "accessControl": {
+        "title": "Access Control",
+        "shortDescription": "RBAC, MFA, SSO, and audit logging for identity and access governance.",
+        "overview": "Access control decides who can do what, where, and when. We design role-based access control models, deploy multi-factor authentication at sensitive boundaries, implement single sign-on to reduce password sprawl, and produce audit logs that actually answer 'who did this and when'.",
+        "challenges": "Identity sprawl — separate accounts for every system, shared admin passwords, no MFA on critical assets — is the single largest preventable cause of breaches. Yet access reviews are rarely performed.",
+        "solution": "We design RBAC with clear role definitions, deploy SSO (SAML, OIDC) across enterprise apps, enforce MFA for privileged access, and produce quarterly access review reports with attestation.",
+        "capabilities": {
+          "rbac": "Role-based access control design",
+          "mfa": "Multi-factor enforcement",
+          "sso": "Single sign-on (SAML, OIDC)",
+          "auditLog": "Audit logging and access review"
+        }
+      },
+      "customSoftwareDevelopment": {
+        "title": "Custom Software Development",
+        "shortDescription": "End-to-end custom software — discovery, architecture, engineering, delivery.",
+        "overview": "Custom software is justified when off-the-shelf products do not fit your workflow or your competitive advantage. We build custom systems with a disciplined lifecycle: discovery, architecture, engineering, delivery. The deliverable is working software — and the engineering context to operate and extend it.",
+        "challenges": "Custom software projects fail when discovery is skipped, architecture is improvised, and 'done' is undefined. The result is a system nobody can maintain.",
+        "solution": "We run a structured engagement: discovery workshops, written architecture document, incremental delivery with demos, and a handover that includes documentation, test coverage, and operational runbooks.",
+        "capabilities": {
+          "discovery": "Discovery and requirements engineering",
+          "architecture": "Architecture document (C4 model)",
+          "engineering": "Engineering with test coverage",
+          "delivery": "Incremental delivery and handover"
+        }
+      },
+      "enterpriseApplications": {
+        "title": "Enterprise Applications",
+        "shortDescription": "ERP, CRM, workflow automation, and reporting systems for the enterprise.",
+        "overview": "Enterprise applications run the operational backbone of the business. We design, integrate, and extend ERP, CRM, workflow automation, and reporting systems — with attention to data model, integration points, and the user experience of employees who depend on these tools daily.",
+        "challenges": "Enterprise applications often become 'second databases' — fragmented, manually reconciled, and bypassed by users who build shadow spreadsheets. The system stops being the source of truth.",
+        "solution": "We map the data model, integrate authoritative sources via APIs, automate workflows that move data instead of humans, and produce reporting that reflects a single source of truth.",
+        "capabilities": {
+          "erp": "ERP design and integration",
+          "crm": "CRM workflows and pipelines",
+          "workflow": "Workflow automation engines",
+          "reporting": "Reporting and analytics"
+        }
+      },
+      "backendDevelopment": {
+        "title": "Backend Development",
+        "shortDescription": "Service-oriented backends — APIs, business logic, caching, and queues.",
+        "overview": "The backend is where business logic actually lives. We build service-oriented backends with clear API contracts, separation between transport and domain logic, caching for read-heavy paths, and asynchronous queues for long-running work. Backends that are observable, testable, and operable.",
+        "challenges": "Backends that mix transport, persistence, and business logic in one layer become unmaintainable. Changes have unpredictable blast radius. Performance tuning is guesswork.",
+        "solution": "We design services with explicit contracts, separate domain logic from transport, implement caching and queues where the workload justifies them, and ship with health checks and metrics from day one.",
+        "capabilities": {
+          "apis": "API contracts (OpenAPI)",
+          "services": "Service-oriented architecture",
+          "caching": "Caching strategy (Redis)",
+          "queues": "Asynchronous queues"
+        }
+      },
+      "apiDevelopment": {
+        "title": "API Development",
+        "shortDescription": "REST and GraphQL APIs with authentication, versioning, and documentation.",
+        "overview": "APIs are the contract between systems. We design and build REST and GraphQL APIs with explicit schemas, authentication, versioning, rate limiting, and documentation that developers can actually use. APIs designed as products, not afterthoughts.",
+        "challenges": "Undocumented APIs become integration debt. Consumers reverse-engineer behavior, version changes break clients silently, and security is enforced inconsistently across endpoints.",
+        "solution": "We define APIs as OpenAPI specifications first, generate server stubs and client SDKs from them, implement consistent authentication and rate limiting, and publish documentation that stays in sync with the implementation.",
+        "capabilities": {
+          "rest": "REST API design",
+          "graphql": "GraphQL schemas and resolvers",
+          "auth": "Authentication (OAuth2, JWT)",
+          "versioning": "Versioning and deprecation"
+        }
+      },
+      "databaseArchitecture": {
+        "title": "Database Architecture",
+        "shortDescription": "Data modeling, indexing, sharding, and migration strategy for relational and NoSQL.",
+        "overview": "Database architecture decides what your application can do at scale. We design data models, indexing strategies, sharding schemes, and migration paths — for PostgreSQL, MySQL, MongoDB, and Redis — so the database supports the application's load profile, not the other way around.",
+        "challenges": "Databases evolve through migrations that nobody documented. Indexes are missing on hot paths. The schema represents five years of organic growth, and the query planner knows things the team has forgotten.",
+        "solution": "We document the existing schema, design indexes against actual query patterns, plan a sharding or read-replica strategy where the load justifies it, and produce migration runbooks with backward-compatible rollout.",
+        "capabilities": {
+          "modeling": "Relational and document modeling",
+          "indexing": "Index strategy against queries",
+          "sharding": "Sharding and replication",
+          "migration": "Backward-compatible migrations"
+        }
+      },
+      "systemIntegration": {
+        "title": "System Integration",
+        "shortDescription": "Middleware, ETL, webhooks, and monitoring across heterogeneous systems.",
+        "overview": "System integration is what makes a stack of separate products behave like one platform. We design middleware, ETL pipelines, webhook bridges, and integration monitoring — so data flows reliably between systems that were never designed to talk to each other.",
+        "challenges": "Integration is where most 'system problems' actually live. Cron jobs that fail silently, batch scripts that duplicate records, vendor APIs that change without notice — these are integration failures, not application bugs.",
+        "solution": "We design integration patterns appropriate to the workload (sync vs async, push vs pull), implement retry and dead-letter handling, and produce monitoring that surfaces integration failures before users notice them.",
+        "capabilities": {
+          "middleware": "Middleware and message brokers",
+          "etl": "ETL pipelines",
+          "webhooks": "Webhook bridges",
+          "monitoring": "Integration monitoring"
+        }
+      },
+      "corporateWebsites": {
+        "title": "Website Design & Development",
+        "shortDescription": "Professional websites designed around your business identity and requirements.",
+        "overview": "A professional digital presence is an important need for many businesses. A website can play a valuable role in presenting services, connecting with customers, and supporting commercial growth. At SAFE DATA, website design and development focus on business requirements, user experience, performance, and maintainability.",
+        "challenges": "A website that does not reflect the business identity, provides a poor user experience, displays poorly on mobile devices, or has a weak technical foundation can make effective communication with audiences difficult.",
+        "solution": "After understanding your business goals and requirements, we design the site structure and user experience, then implement the website according to the project’s needs.",
+        "capabilities": {
+          "cms": "Website structure and page design",
+          "seo": "SEO fundamentals and content structure",
+          "performance": "Website speed and performance",
+          "i18n": "Responsive design and multilingual support where required"
+        }
+      },
+      "webApplications": {
+        "title": "Web Applications",
+        "shortDescription": "SPA and SSR web apps with authentication, real-time updates, and analytics.",
+        "overview": "Web applications are interactive systems delivered through the browser. We build single-page and server-rendered applications with authentication, real-time updates where useful, and analytics that tell you what users actually do — not just what they clicked.",
+        "challenges": "Web apps without analytics are guesswork. Apps without auth models are liabilities. Apps without performance budgets become slow in production even when they felt fast in development.",
+        "solution": "We design the auth model and state management upfront, implement SSR where it improves UX or SEO, wire in analytics that respect privacy, and ship with performance budgets enforced in CI.",
+        "capabilities": {
+          "spa": "Single-page application architecture",
+          "ssr": "Server-side rendering",
+          "auth": "Authentication and session management",
+          "analytics": "Privacy-respecting analytics"
+        }
+      },
+      "ecommercePlatforms": {
+        "title": "E-commerce Platforms",
+        "shortDescription": "Catalog, payments, checkout, and inventory for online commerce.",
+        "overview": "E-commerce platforms are where revenue meets technology. We build catalog, payments, checkout, and inventory systems — designed for transactional integrity, fraud-resistant checkout, and operational reporting that finance teams trust.",
+        "challenges": "E-commerce systems fail at the seams — payment provider changes, inventory drifts, checkout flow loses users, and finance cannot reconcile. Each failure costs revenue directly.",
+        "solution": "We design idempotent payment flows, real-time inventory sync, checkout UX optimized against real funnel data, and reconciliation reports that match finance expectations to the cent.",
+        "capabilities": {
+          "catalog": "Catalog and product modeling",
+          "payments": "Payment gateway integration",
+          "checkout": "Checkout UX and fraud controls",
+          "inventory": "Real-time inventory sync"
+        }
+      },
+      "androidApplications": {
+        "title": "Android Applications",
+        "shortDescription": "Native Android apps in Kotlin with offline support and store distribution.",
+        "overview": "Android is the world's most widely deployed platform. We build native Android applications in Kotlin — with proper lifecycle management, offline-first patterns where connectivity is unreliable, and Play Store distribution handled end-to-end.",
+        "challenges": "Cross-platform shortcuts often leave Android users with a second-class experience — slow startup, janky scrolling, and lifecycle bugs that lose user state. Native Android deserves native engineering.",
+        "solution": "We engineer native Android with proper architecture (MVVM or MVI), measure startup time and frame rate as first-class metrics, implement offline sync where the use case demands it, and handle Play Store rollout including staged rollout.",
+        "capabilities": {
+          "native": "Native Android (Kotlin)",
+          "kotlin": "Modern Kotlin coroutines/Flow",
+          "offline": "Offline-first sync patterns",
+          "distribution": "Play Store rollout"
+        }
+      },
+      "iosApplications": {
+        "title": "iOS Applications",
+        "shortDescription": "Native iOS apps in Swift with App Store distribution and offline support.",
+        "overview": "iOS users expect polish. We build native iOS applications in Swift — with proper state management, lifecycle correctness, App Store submission handled end-to-end, and offline behavior that respects the realities of mobile connectivity.",
+        "challenges": "iOS apps rejected at review, or shipped with battery-draining bugs, damage brand and revenue. The platform rewards engineering attention to detail.",
+        "solution": "We engineer native iOS with proper architecture, measure battery and network impact as core metrics, implement offline sync where the use case demands, and handle App Store submission including TestFlight beta distribution.",
+        "capabilities": {
+          "native": "Native iOS (Swift)",
+          "swift": "SwiftUI / UIKit",
+          "appStore": "App Store submission",
+          "distribution": "TestFlight beta distribution"
+        }
+      },
+      "crossPlatformDevelopment": {
+        "title": "Mobile Application Design & Development",
+        "shortDescription": "Mobile applications designed and developed around user and business needs.",
+        "overview": "A mobile application can be an effective way to deliver services, simplify processes, and maintain an ongoing connection with customers. SAFE DATA provides application design and development focused on business requirements, user experience, performance, and future adaptability.",
+        "challenges": "Insufficient understanding of user needs, poor design, weak performance, and difficult maintenance can reduce the value an application delivers to both a business and its users.",
+        "solution": "We review requirements and usage scenarios, then plan the user experience, select suitable technologies, and develop the application according to the project’s scope and objectives.",
+        "capabilities": {
+          "flutter": "Cross-platform application development",
+          "rn": "Technology selection suited to each project",
+          "shared": "User experience and application logic design",
+          "release": "Technical preparation and release support"
+        }
+      },
+      "uiUxDesign": {
+        "title": "UI/UX Design",
+        "shortDescription": "User research, wireframes, prototypes, and design systems.",
+        "overview": "UI/UX design is engineering for humans. We conduct user research, produce wireframes and prototypes, and build design systems — so the product is usable, accessible, and consistent across surfaces. Design decisions are evidence-based, not aesthetic preferences.",
+        "challenges": "Design that skips research ships opinions. Design that skips prototyping ships surprises. Both produce products users cannot or will not use.",
+        "solution": "We start with user research (interviews, analytics, task analysis), produce wireframes and clickable prototypes, validate with usability tests, and codify the result in a design system that engineering can implement consistently.",
+        "capabilities": {
+          "research": "User research and task analysis",
+          "wireframes": "Wireframes and information architecture",
+          "prototypes": "Interactive prototypes",
+          "designSystem": "Design system and tokens"
+        }
+      },
+      "itEquipmentSupply": {
+        "title": "IT Equipment Supply",
+        "shortDescription": "Supply of IT and networking equipment based on your organization’s technical needs.",
+        "overview": "Choosing the right equipment is an important part of building a reliable IT environment. SAFE DATA helps businesses identify and source IT and networking equipment based on project requirements, technical specifications, compatibility, and available budget.",
+        "challenges": "Choosing equipment without a clear understanding of technical requirements can lead to compatibility issues, unnecessary costs, and infrastructure that does not meet operational needs.",
+        "solution": "We review the intended use and technical requirements, help identify suitable equipment, and coordinate supply in line with the agreed project scope.",
+        "capabilities": {
+          "assessment": "Requirements and technical specification review",
+          "network": "Networking equipment supply",
+          "servers": "Server and infrastructure equipment",
+          "workstations": "Business computing equipment and IT supplies"
+        }
+      },
+      "voipSystems": {
+        "title": "VoIP Systems",
+        "shortDescription": "Design, setup, and configuration of IP-based business telephone systems.",
+        "overview": "Business communication systems play an important role in customer service and daily operations. SAFE DATA provides VoIP solutions that help organizations manage calls through IP-based telephony, with configurations tailored to their size and communication requirements.",
+        "challenges": "Traditional or poorly configured telephone systems can make it difficult to manage calls, extend services, and support changing business needs.",
+        "solution": "We review communication requirements, plan the VoIP setup, configure the required components, and verify that the system works as expected.",
+        "capabilities": {
+          "planning": "Communication requirements assessment",
+          "design": "VoIP system design",
+          "setup": "IP-PBX setup and configuration",
+          "management": "Call features and administration"
+        }
+      },
+      "cctvSystems": {
+        "title": "CCTV & Video Surveillance",
+        "shortDescription": "Planning, installation, and setup of video surveillance systems for businesses.",
+        "overview": "Video surveillance can help organizations monitor facilities, improve situational awareness, and review recorded events. SAFE DATA provides CCTV solutions planned around the layout, coverage requirements, and operational needs of each site.",
+        "challenges": "Poor camera placement, unsuitable equipment, and incorrect configuration can leave important areas uncovered or make recorded footage difficult to access and review.",
+        "solution": "We assess the site and coverage requirements, recommend suitable equipment and camera locations, install and configure the system, and verify recording and viewing functions.",
+        "capabilities": {
+          "assessment": "Site and coverage assessment",
+          "equipment": "CCTV equipment supply",
+          "installation": "Camera installation and setup",
+          "configuration": "System configuration and performance check"
+        }
+      }
+    }
+  }
+}

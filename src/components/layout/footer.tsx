@@ -3,7 +3,7 @@
 import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { Mail, Phone, MapPin, Clock, Linkedin, Github, Twitter } from "lucide-react";
-import { Logo, LogoMark } from "./logo";
+import { Logo } from "./logo";
 import { mainNav } from "@/config/navigation";
 import { serviceCategories } from "@/config/services";
 import { siteConfig } from "@/config/site";
@@ -134,9 +134,8 @@ export function Footer() {
         {/* Bottom bar */}
         <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center">
           <div className="flex items-center gap-2">
-            <LogoMark className="h-4 w-4" aria-hidden="true" />
             <span>
-              © {year} {t("brand.name")}. {t("footer.rights")}
+              © {2023} {t("brand.name")}. {t("footer.rights")}
             </span>
           </div>
           <div className="flex items-center gap-4">

@@ -18,8 +18,9 @@ const STEPS = [
  *
  * Design intent: on desktop, the five steps form a horizontal sequence with
  * a connecting hairline rule; on mobile/tablet they collapse into a
- * vertical timeline. Each step has a mono numeric label and a circular
- * icon marker that picks up the accent on hover.
+ * vertical timeline. Each step has a circular icon marker that picks up
+ * the accent on hover; steps are identified by their titles, not
+ * artificial phase numbering.
  */
 export function ApproachSection() {
   const t = useTranslations("approachSection");
@@ -55,10 +56,7 @@ export function ApproachSection() {
                   <div className="relative z-10 flex h-14 w-14 items-center justify-center rounded-full border border-[var(--divider)] bg-[var(--surface)] transition-colors group-hover:border-accent-brand group-hover:text-accent-brand">
                     <Icon className="h-5 w-5 text-accent-brand" aria-hidden="true" />
                   </div>
-                  <span className="mt-2 font-numeric text-[10px] uppercase tracking-wider text-[var(--text-muted)]">
-                    {t("phaseLabel")} {String(idx + 1).padStart(2, "0")}
-                  </span>
-                  <h3 className="mt-2 text-base font-semibold text-foreground">
+                  <h3 className="mt-3 text-base font-semibold text-foreground">
                     {t(`steps.${step.key}.title`)}
                   </h3>
                   <p className="mt-1.5 text-xs leading-relaxed text-[var(--text-secondary)]">
@@ -92,9 +90,6 @@ export function ApproachSection() {
                   )}
                 </div>
                 <div className="pb-2">
-                  <span className="font-numeric text-[10px] uppercase tracking-wider text-[var(--text-muted)]">
-                    {t("phaseLabel")} {String(idx + 1).padStart(2, "0")}
-                  </span>
                   <h3 className="mt-0.5 text-base font-semibold text-foreground">
                     {t(`steps.${step.key}.title`)}
                   </h3>

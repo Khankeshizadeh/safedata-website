@@ -4,10 +4,21 @@ A production-ready, bilingual (Persian / English) corporate website for **SAFE D
 
 ---
 
+## Content principles
+
+Client-facing copy is written for business decision-makers, not for developers reviewing the template. Concretely:
+
+- The site sells **services and business outcomes** (infrastructure, networking, communication systems, security, software) — never the website's own implementation details. Bilingual delivery, responsive layout, and similar website capabilities are treated as ordinary engineering and are not advertised as business value anywhere in the visible content.
+- Sections and portfolio works are identified by **names, icons, and descriptive labels** — not artificial index numbers (`01 / 04`, `Phase 02`). Numbered chrome reads as template decoration; where order matters (process steps, approach phases), the sequence speaks for itself.
+- The hero presents the company and its offer over the brand visual; portfolio captions describe what each photo actually shows. No invented client names, achievements, or unverifiable metrics are presented to visitors.
+- Developer-facing notes (e.g. the contact form's backend wiring) live in this README and `.env.example` — not on the page a client reads.
+
 ## Features
 
-- **Bilingual (FA / EN)** with full RTL support, locale-prefixed routing (`/fa`, `/en`) — Persian is the default
-- **27 service detail pages** across 4 practice areas, all generated from a single config
+- **30 service detail pages** across 5 practice areas, all generated from a single config
+- **Portfolio section + gallery page** (`/portfolio`) presenting the 11 supplied project photos in a masonry grid that preserves each photo's original aspect ratio
+- **Articles section** (`/articles`) with editorial posters embedded as figures in the article body
+- **Official brand assets**: `logo.svg` as favicon, `safedata-combination-mark.svg` as the header/footer/mobile logo, and the branded hero visual as the homepage's dominant image
 - **Enterprise-grade design system**: deep navy + electric cyan, Inter (Latin) + Vazirmatn (Persian)
 - **Validated contact form** (React Hook Form + Zod) with accessible error messaging
 - **SEO**: per-page metadata, hreflang alternates, sitemap.xml, robots.txt, JSON-LD structured data
@@ -42,30 +53,41 @@ src/
       about/page.tsx       # About Us
       services/
         page.tsx           # Services overview
-        [slug]/page.tsx    # Service detail (27 routes, statically generated)
+        [slug]/page.tsx    # Service detail (30 routes, statically generated)
+      portfolio/page.tsx   # Portfolio gallery (11 project photos)
+      articles/
+        page.tsx           # Articles index
+        [slug]/page.tsx    # Article detail (editorial poster figures)
       contact/page.tsx     # Contact page with validated form
     layout.tsx             # Root HTML shell (fonts, Toaster)
     page.tsx               # "/" → redirect to /fa (default locale)
     robots.ts              # Dynamic robots.txt
     sitemap.ts             # Multilingual sitemap.xml with hreflang
+  assets/
+    hero/                  # Branded homepage hero visual
+    portfolio/             # Supplied project photos (portfolio-1..11)
+    articles/              # Supplied editorial posters (layer-sample)
+    brand/                 # safedata-combination-mark.svg (header logo)
   components/
     layout/                # Header, Footer, MobileNav, LanguageSwitcher, Logo
-    sections/              # Hero, Services, Why, Approach, Technology, CTA
+    sections/              # Hero, Services, Why, Approach, Technology, Portfolio, CTA
     shared/                # Section, SectionHeading, PageHeader
     services/              # (reserved for service components)
     contact/               # ContactForm (RHF + Zod)
     seo/                   # OrganizationJsonLd
     ui/                    # shadcn/ui component library
   config/
-    site.ts                # Brand, contact, social placeholders (env-driven)
+    site.ts                # Brand, contact email, phone/social placeholders (env-driven)
     navigation.ts          # Nav structure + localizedHref helper
-    services.ts            # 4 categories + 27 services + helpers
+    services.ts            # 5 categories + 30 services + helpers
+    portfolio.ts           # 11 portfolio photos + neutral bilingual labels
+    articles.ts            # Article slugs, dates, poster figures
   i18n/
     routing.ts             # Locales (fa default), defaultLocale, navigation helpers
     request.ts             # Server-side message loader
   messages/
-    fa.json                # Persian translations (incl. all 27 service bodies)
-    en.json                # English translations (incl. all 27 service bodies)
+    fa.json                # Persian translations (incl. all 30 service bodies)
+    en.json                # English translations (incl. all 30 service bodies)
   lib/
     utils.ts               # cn() class merge helper
     validations.ts         # contactFormSchema (Zod)
@@ -101,13 +123,13 @@ cp .env.example .env.local
 Required variables (see `.env.example` for the full list):
 
 - `NEXT_PUBLIC_SITE_URL` — canonical site URL
-- `NEXT_PUBLIC_CONTACT_EMAIL` — public business email
+- `NEXT_PUBLIC_CONTACT_EMAIL` — public business email (defaults to `info@safedataco.ir`)
 - `NEXT_PUBLIC_CONTACT_PHONE` — public business phone
 - `NEXT_PUBLIC_CONTACT_ADDRESS` — office address
 - `NEXT_PUBLIC_SOCIAL_LINKEDIN` / `NEXT_PUBLIC_SOCIAL_GITHUB` / `NEXT_PUBLIC_SOCIAL_TWITTER`
 - `CONTACT_FORM_ENDPOINT` — (optional) backend URL for the contact form
 
-> **Note:** Contact details and social URLs ship as **clearly-marked placeholders**. Replace them before going to production.
+> **Note:** The contact email defaults to `info@safedataco.ir`; phone, address and social URLs ship as **clearly-marked placeholders**. Replace them before going to production.
 
 ### Run the dev server
 
@@ -158,7 +180,7 @@ export const defaultLocale: Locale = "fa"; // change to "en" if desired
 
 ## Services Architecture
 
-All 27 services are defined in `src/config/services.ts`. Each service has:
+All 30 services are defined in `src/config/services.ts`. Each service has:
 
 - `slug` — URL segment (`/en/services/server-architecture`)
 - `category` — one of `infrastructure`, `networking`, `software`, `web-mobile`
@@ -225,7 +247,7 @@ bun run start  # serves the standalone build
 ## Known Limitations
 
 1. **Contact form** does not deliver messages yet — requires a backend endpoint to be wired up (clearly documented in `.env.example`).
-2. **Contact info, social links, and address** are placeholders — replace before production.
+2. **Phone, address, and social links** are placeholders — replace before production. (The contact email is real: `info@safedataco.ir`.)
 3. **Open Graph images** are referenced but not generated. Add a custom OG image at `public/og.png` or implement `ImageResponse` for dynamic OG generation.
 
 ---

@@ -61,7 +61,7 @@ export async function generateMetadata({
       description: t("defaultDescription"),
     },
     robots: { index: true, follow: true },
-    icons: { icon: "/logo.svg" },
+    icons: { icon: { url: "/logo.svg", type: "image/svg+xml" } },
   };
 }
 

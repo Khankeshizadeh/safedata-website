@@ -18,7 +18,8 @@ import { cn } from "@/lib/utils";
  *    rule), while the remaining categories use a tighter 3-up layout.
  *  - Cards use a left-aligned accent stripe on hover (not a top stripe),
  *    reinforcing the editorial / index-card metaphor.
- *  - Numbered with `font-numeric` mono labels for technical credibility.
+ *  - Categories are identified by icon and name — no artificial index
+ *    numbers, which read as template decoration rather than information.
  */
 export function ServicesSection() {
   const t = useTranslations();
@@ -33,11 +34,11 @@ export function ServicesSection() {
       />
 
       {/* Feature card — first category, wide */}
-      <FeatureCategoryCard slug={feature.slug} i18nKey={feature.i18nKey} icon={feature.icon} index={0} />
+      <FeatureCategoryCard slug={feature.slug} i18nKey={feature.i18nKey} icon={feature.icon} />
 
       {/* Remaining categories — 3-up */}
       <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {rest.map((cat, idx) => {
+        {rest.map((cat) => {
           const CatIcon = cat.icon;
           return (
             <motion.div
@@ -45,7 +46,7 @@ export function ServicesSection() {
               initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.4, delay: idx * 0.06 }}
+              transition={{ duration: 0.4 }}
               className="group relative flex flex-col overflow-hidden rounded-xl border border-[var(--divider)] bg-[var(--surface)] p-6 transition-all hover:-translate-y-0.5 hover:border-accent-brand/40 hover:shadow-md"
             >
               {/* Left accent stripe on hover — editorial index-card metaphor */}
@@ -56,9 +57,6 @@ export function ServicesSection() {
               <div className="flex items-center justify-between">
                 <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-accent-brand/10 text-accent-brand">
                   <CatIcon className="h-5 w-5" aria-hidden="true" />
-                </span>
-                <span className="font-numeric text-xs text-[var(--text-muted)]">
-                  {String(idx + 2).padStart(2, "0")}
                 </span>
               </div>
               <h3 className="mt-5 text-lg font-semibold text-foreground">
@@ -102,12 +100,10 @@ function FeatureCategoryCard({
   slug,
   i18nKey,
   icon: Icon,
-  index,
 }: {
   slug: string;
   i18nKey: string;
   icon: React.ComponentType<{ className?: string }>;
-  index: number;
 }) {
   const t = useTranslations();
   return (
@@ -115,20 +111,17 @@ function FeatureCategoryCard({
       initial={{ opacity: 0, y: 16 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
-      transition={{ duration: 0.45, delay: index * 0.06 }}
+      transition={{ duration: 0.45 }}
       className="group relative mt-12 overflow-hidden rounded-xl border border-[var(--divider)] bg-[var(--surface)] transition-all hover:border-accent-brand/40 hover:shadow-md"
     >
       <div className="grid grid-cols-1 gap-0 md:grid-cols-12">
-        {/* Left accent column — a vertical rule with the icon + number */}
+        {/* Left accent column — a vertical rule with the icon and section eyebrow */}
         <div className="flex items-center gap-4 border-b border-[var(--divider)] p-6 md:border-b-0 md:border-e md:p-8 md:col-span-4">
           <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-accent-brand/10 text-accent-brand">
             <Icon className="h-7 w-7" aria-hidden="true" />
           </span>
           <div>
-            <div className="font-numeric text-xs text-[var(--text-muted)]">
-              {String(index + 1).padStart(2, "0")} / {String(serviceCategories.length).padStart(2, "0")}
-            </div>
-            <div className="mt-0.5 text-xs font-semibold uppercase tracking-wider text-accent-brand">
+            <div className="text-xs font-semibold uppercase tracking-wider text-accent-brand">
               {t("servicesSection.eyebrow")}
             </div>
           </div>

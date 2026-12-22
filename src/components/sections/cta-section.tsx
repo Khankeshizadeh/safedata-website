@@ -12,7 +12,8 @@ import { Button } from "@/components/ui/button";
  * Design intent:
  *  - Uses the deep brand surface token (--brand-deep), which adapts to the
  *    active theme (luminous near-white in dark mode, deep navy in light).
- *  - Architectural grid at low opacity, a single off-center accent glow.
+ *  - A single off-center accent glow provides depth without decorative
+ *    patterns.
  *  - Centered editorial headline with a mono eyebrow label.
  *  - The primary CTA button uses the accent-brand fill (cyan) on top of the
  *    brand band, providing strong contrast in both themes.
@@ -22,11 +23,6 @@ export function CtaSection() {
 
   return (
     <section className="relative overflow-hidden border-y border-[var(--divider)] bg-[var(--brand-deep)] py-16 text-[var(--primary-foreground)] md:py-24">
-      {/* Background grid */}
-      <div
-        className="absolute inset-0 bg-grid opacity-[0.08]"
-        aria-hidden="true"
-      />
       {/* Accent glow */}
       <div
         className="absolute -top-24 end-1/4 h-64 w-[32rem] rounded-full bg-accent-brand/25 blur-3xl"

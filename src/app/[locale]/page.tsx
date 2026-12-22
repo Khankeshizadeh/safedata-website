@@ -6,6 +6,7 @@ import { ServicesSection } from "@/components/sections/services-section";
 import { WhySection } from "@/components/sections/why-section";
 import { ApproachSection } from "@/components/sections/approach-section";
 import { TechnologySection } from "@/components/sections/technology-section";
+import { PortfolioSection } from "@/components/sections/portfolio-section";
 import { CtaSection } from "@/components/sections/cta-section";
 import { OrganizationJsonLd } from "@/components/seo/organization-jsonld";
 
@@ -54,6 +55,7 @@ export default async function HomePage({
       <WhySection />
       <ApproachSection />
       <TechnologySection />
+      <PortfolioSection />
       <CtaSection />
     </>
   );

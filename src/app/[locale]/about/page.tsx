@@ -79,6 +79,14 @@ export default async function AboutPage({ params }: PageProps) {
             <p className="mt-5 text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">
               {t("intro.body")}
             </p>
+            <div className="mt-6 rounded-xl border border-[var(--divider)] bg-[var(--surface)] p-5">
+              <h3 className="text-sm font-semibold uppercase tracking-wider text-accent-brand">
+                {t("scope.title")}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+                {t("scope.body")}
+              </p>
+            </div>
           </div>
           <aside className="lg:col-span-5">
             <div className="rounded-xl border border-[var(--divider)] bg-[var(--surface-sunken)] p-6">
@@ -87,7 +95,7 @@ export default async function AboutPage({ params }: PageProps) {
                   <Building2 className="h-6 w-6" aria-hidden="true" />
                 </span>
                 <div>
-                  <div className="font-numeric text-xs uppercase tracking-wider text-accent-brand">
+                  <div className="text-xs uppercase tracking-wider text-accent-brand">
                     {t("title")}
                   </div>
                   <div className="text-lg font-bold text-foreground">
@@ -99,10 +107,6 @@ export default async function AboutPage({ params }: PageProps) {
                 <div className="flex items-center justify-between gap-2 border-b border-[var(--divider)] pb-3">
                   <dt className="text-[var(--text-muted)]">{t("sidebar.focus")}</dt>
                   <dd className="font-medium text-foreground">{t("sidebar.focusValue")}</dd>
-                </div>
-                <div className="flex items-center justify-between gap-2 border-b border-[var(--divider)] pb-3">
-                  <dt className="text-[var(--text-muted)]">{t("sidebar.languages")}</dt>
-                  <dd className="font-medium text-foreground" dir="ltr">{t("sidebar.languagesValue")}</dd>
                 </div>
                 <div className="flex items-center justify-between gap-2">
                   <dt className="text-[var(--text-muted)]">{t("sidebar.practiceAreas")}</dt>
@@ -154,7 +158,7 @@ export default async function AboutPage({ params }: PageProps) {
           subtitle={t("values.subtitle")}
         />
         <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {VALUES.map((v, idx) => {
+          {VALUES.map((v) => {
             const Icon = v.icon;
             return (
               <article
@@ -164,9 +168,6 @@ export default async function AboutPage({ params }: PageProps) {
                 <div className="flex items-center gap-3">
                   <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-primary-foreground">
                     <Icon className="h-5 w-5" aria-hidden="true" />
-                  </span>
-                  <span className="font-numeric text-xs uppercase tracking-wider text-[var(--text-muted)]">
-                    {String(idx + 1).padStart(2, "0")}
                   </span>
                 </div>
                 <h3 className="mt-4 text-lg font-semibold text-foreground">

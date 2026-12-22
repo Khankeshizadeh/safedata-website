@@ -69,10 +69,7 @@ export default async function ServicesPage({ params }: PageProps) {
                   <CatIcon className="h-6 w-6" aria-hidden="true" />
                 </span>
                 <div>
-                  <span className="font-numeric text-xs uppercase tracking-wider text-accent-brand">
-                    {String(catIdx + 1).padStart(2, "0")} / {String(serviceCategories.length).padStart(2, "0")}
-                  </span>
-                  <h2 className="mt-1 text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
+                  <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
                     {t(`categories.${cat.slug === "web-mobile" ? "webMobile" : cat.slug}.name`)}
                   </h2>
                   <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[var(--text-secondary)]">

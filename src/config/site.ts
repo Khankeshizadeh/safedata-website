@@ -13,15 +13,16 @@ export const siteConfig = {
 
   // ── Replaceable contact placeholders ────────────────────────────────
   contact: {
-    // PLACEHOLDER — replace with the real business email before production.
-    email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "hello@safedata.example",
+    // Public contact address — feeds the footer, contact page, mailto links
+    // and JSON-LD. Can be overridden per deployment via NEXT_PUBLIC_CONTACT_EMAIL.
+    email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "info@safedataco.ir",
     // PLACEHOLDER — replace with the real business phone before production.
-    phone: process.env.NEXT_PUBLIC_CONTACT_PHONE ?? "+98 21 0000 0000",
+    phone: process.env.NEXT_PUBLIC_CONTACT_PHONE ?? "+98 937 428 7230",
     // PLACEHOLDER — replace with the real office address before production.
     address: process.env.NEXT_PUBLIC_CONTACT_ADDRESS ?? "Tehran, Iran",
     hours: {
       en: "Sun–Thu, 9:00–18:00",
-      fa: "یکشنبه تا پنجشنبه، ۹:۰۰–۱۸:۰۰",
+      fa: "شنبه تا پنجشنبه، ۹:۰۰–۱۸:۰۰",
     },
   },
 
