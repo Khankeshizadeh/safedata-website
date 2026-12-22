@@ -1,0 +1,472 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ───────────────────────────────────────────────────────────────────────
+   SAFE DATA — Design System Foundation
+   ───────────────────────────────────────────────────────────────────────
+   Tokens are authored as OKLCH for perceptual uniformity. Light and dark
+   themes are designed *independently* — dark is not a color-inverted copy
+   of light. Surfaces, accents, borders and shadows are each tuned per
+   theme to preserve brand identity while optimizing contrast and comfort.
+   ─────────────────────────────────────────────────────────────────────── */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-fa: var(--font-fa);
+  --font-mono: var(--font-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  /* Semantic surface tokens used across marketing surfaces */
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-brand: var(--brand);
+  --color-brand-deep: var(--brand-deep);
+  --color-brand-soft: var(--brand-soft);
+  --color-accent-brand: var(--accent-brand);
+  --color-accent-brand-soft: var(--accent-brand-soft);
+  --color-divider: var(--divider);
+  --color-focus-ring: var(--focus-ring);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   LIGHT THEME — refined, warm-neutral, comfortable for extended reading
+   ─────────────────────────────────────────────────────────────────────── */
+:root {
+  --radius: 0.625rem;
+
+  /* Base surfaces — warm-cool neutral, not pure white */
+  --background: oklch(0.985 0.003 250);            /* warm paper */
+  --foreground: oklch(0.21 0.022 264);             /* graphite-navy */
+  --surface: oklch(1 0 0);                          /* pure white surface */
+  --surface-elevated: oklch(0.998 0.002 250);      /* near-white elevated */
+  --surface-sunken: oklch(0.965 0.006 250);        /* sunken recessed */
+
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.21 0.022 264);
+
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.21 0.022 264);
+
+  /* Primary — deep navy (brand) */
+  --primary: oklch(0.30 0.075 263);
+  --primary-foreground: oklch(0.99 0.003 250);
+
+  /* Secondary surface */
+  --secondary: oklch(0.965 0.008 250);
+  --secondary-foreground: oklch(0.30 0.075 263);
+
+  --muted: oklch(0.97 0.006 250);
+  --muted-foreground: oklch(0.48 0.022 263);
+
+  /* Accent — refined cyan (slightly desaturated for sophistication) */
+  --accent: oklch(0.74 0.13 200);
+  --accent-foreground: oklch(0.20 0.05 230);
+
+  --destructive: oklch(0.58 0.24 27);
+  --destructive-foreground: oklch(0.99 0.003 250);
+
+  --border: oklch(0.91 0.008 250);
+  --input: oklch(0.91 0.008 250);
+  --ring: oklch(0.74 0.13 200);
+  --divider: oklch(0.90 0.008 250);
+
+  /* Text scale */
+  --text-primary: oklch(0.21 0.022 264);
+  --text-secondary: oklch(0.38 0.025 263);
+  --text-muted: oklch(0.55 0.018 260);
+
+  /* Brand tokens */
+  --brand: oklch(0.30 0.075 263);            /* navy */
+  --brand-deep: oklch(0.22 0.06 265);        /* deep navy */
+  --brand-soft: oklch(0.40 0.06 262);        /* softer navy */
+  --accent-brand: oklch(0.62 0.15 205);      /* saturated cyan for marks */
+  --accent-brand-soft: oklch(0.82 0.09 200); /* soft cyan tint */
+
+  /* Focus + status */
+  --focus-ring: oklch(0.62 0.15 205);
+  --success: oklch(0.60 0.14 155);
+  --success-foreground: oklch(0.99 0.003 250);
+  --warning: oklch(0.72 0.16 70);
+  --warning-foreground: oklch(0.20 0.05 70);
+  --info: oklch(0.60 0.14 230);
+  --info-foreground: oklch(0.99 0.003 250);
+
+  /* Charts */
+  --chart-1: oklch(0.30 0.075 263);
+  --chart-2: oklch(0.62 0.15 205);
+  --chart-3: oklch(0.55 0.18 240);
+  --chart-4: oklch(0.62 0.15 200);
+  --chart-5: oklch(0.70 0.13 80);
+
+  /* Sidebar */
+  --sidebar: oklch(0.99 0.002 250);
+  --sidebar-foreground: oklch(0.21 0.022 264);
+  --sidebar-primary: oklch(0.30 0.075 263);
+  --sidebar-primary-foreground: oklch(0.99 0.003 250);
+  --sidebar-accent: oklch(0.965 0.008 250);
+  --sidebar-accent-foreground: oklch(0.30 0.075 263);
+  --sidebar-border: oklch(0.91 0.008 250);
+  --sidebar-ring: oklch(0.62 0.15 205);
+
+  /* Shadows — warm, soft, layered */
+  --shadow-color: 263 30% 18%;
+  --shadow-xs: 0 1px 2px 0 oklch(0.21 0.05 263 / 0.06);
+  --shadow-sm: 0 1px 3px 0 oklch(0.21 0.05 263 / 0.08), 0 1px 2px -1px oklch(0.21 0.05 263 / 0.06);
+  --shadow-md: 0 4px 12px -2px oklch(0.21 0.05 263 / 0.10), 0 2px 6px -2px oklch(0.21 0.05 263 / 0.06);
+  --shadow-lg: 0 12px 28px -6px oklch(0.21 0.05 263 / 0.14), 0 6px 12px -4px oklch(0.21 0.05 263 / 0.08);
+
+  /* Fonts — SF Pro system stack for English (LTR) */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    "Helvetica Neue", "Segoe UI", Roboto, sans-serif;
+  --font-mono: "SF Mono", ui-monospace, "JetBrains Mono", "Menlo", "Consolas", monospace;
+}
+
+/* Persian font stack applied via html[lang="fa"] at the bottom of @layer base.
+   We expose Vazirmatn as --font-fa so it can be referenced directly. */
+:root {
+  --font-fa: Vazirmatn, Tahoma, sans-serif;
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   DARK THEME — deep, balanced, premium. Never pure black.
+   Layered surfaces with carefully tuned elevation and contrast.
+   ─────────────────────────────────────────────────────────────────────── */
+.dark {
+  /* Base — deep navy-charcoal (richer than zinc) */
+  --background: oklch(0.185 0.022 264);             /* deep navy bg */
+  --foreground: oklch(0.96 0.006 250);              /* soft off-white */
+  --surface: oklch(0.225 0.025 264);                /* primary surface */
+  --surface-elevated: oklch(0.26 0.028 264);        /* elevated */
+  --surface-sunken: oklch(0.155 0.020 264);         /* sunken recessed */
+
+  --card: oklch(0.225 0.025 264);
+  --card-foreground: oklch(0.96 0.006 250);
+
+  --popover: oklch(0.245 0.028 264);
+  --popover-foreground: oklch(0.96 0.006 250);
+
+  /* Primary inverts to a luminous near-white for buttons on dark */
+  --primary: oklch(0.96 0.006 250);
+  --primary-foreground: oklch(0.22 0.06 265);
+
+  --secondary: oklch(0.275 0.028 264);
+  --secondary-foreground: oklch(0.96 0.006 250);
+
+  --muted: oklch(0.265 0.025 264);
+  --muted-foreground: oklch(0.72 0.018 255);
+
+  /* Accent — slightly brighter cyan for contrast on dark */
+  --accent: oklch(0.78 0.14 198);
+  --accent-foreground: oklch(0.18 0.05 230);
+
+  --destructive: oklch(0.68 0.22 22);
+  --destructive-foreground: oklch(0.99 0.003 250);
+
+  /* Borders — translucent white, not solid (avoids harsh lines) */
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 14%);
+  --ring: oklch(0.78 0.14 198);
+  --divider: oklch(1 0 0 / 8%);
+
+  /* Text scale — tuned for dark background */
+  --text-primary: oklch(0.97 0.006 250);
+  --text-secondary: oklch(0.82 0.012 255);
+  --text-muted: oklch(0.66 0.015 255);
+
+  /* Brand tokens in dark
+     Note: --brand-deep stays a deep, elevated navy (NOT near-white) because
+     it is always paired with white text (hero console panel + CTA band).
+     Making it luminous in dark mode would render white text invisible.
+     It is slightly lifted from the background (0.185 → 0.255) and given a
+     touch more chroma so the CTA band reads as a distinct elevated surface. */
+  --brand: oklch(0.78 0.14 198);               /* accent becomes brand signal */
+  --brand-deep: oklch(0.255 0.07 264);         /* elevated deep navy */
+  --brand-soft: oklch(0.70 0.10 200);
+  --accent-brand: oklch(0.80 0.14 198);
+  --accent-brand-soft: oklch(0.40 0.10 200);
+
+  --focus-ring: oklch(0.80 0.14 198);
+  --success: oklch(0.70 0.16 155);
+  --success-foreground: oklch(0.16 0.04 155);
+  --warning: oklch(0.78 0.16 70);
+  --warning-foreground: oklch(0.20 0.05 70);
+  --info: oklch(0.72 0.14 230);
+  --info-foreground: oklch(0.16 0.04 230);
+
+  --chart-1: oklch(0.78 0.14 198);
+  --chart-2: oklch(0.65 0.18 240);
+  --chart-3: oklch(0.78 0.16 70);
+  --chart-4: oklch(0.62 0.15 200);
+  --chart-5: oklch(0.72 0.18 280);
+
+  --sidebar: oklch(0.225 0.025 264);
+  --sidebar-foreground: oklch(0.96 0.006 250);
+  --sidebar-primary: oklch(0.78 0.14 198);
+  --sidebar-primary-foreground: oklch(0.18 0.05 230);
+  --sidebar-accent: oklch(0.275 0.028 264);
+  --sidebar-accent-foreground: oklch(0.96 0.006 250);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.78 0.14 198);
+
+  /* Shadows — deeper, cooler, with cyan tint for depth */
+  --shadow-xs: 0 1px 2px 0 oklch(0 0 0 / 0.30);
+  --shadow-sm: 0 1px 3px 0 oklch(0 0 0 / 0.40), 0 1px 2px -1px oklch(0 0 0 / 0.30);
+  --shadow-md: 0 4px 12px -2px oklch(0 0 0 / 0.45), 0 2px 6px -2px oklch(0 0 0 / 0.30);
+  --shadow-lg: 0 16px 32px -8px oklch(0 0 0 / 0.55), 0 8px 16px -4px oklch(0 0 0 / 0.35);
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   Vazirmatn — locally hosted variable font (woff2, all weights 100–900)
+   ─────────────────────────────────────────────────────────────────────── */
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("/fonts/Vazirmatn[wght].woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range:
+    U+0600-06FF,   /* Arabic block (covers Persian) */
+    U+200C-200D,   /* ZWNJ, ZWJ — critical for Persian */
+    U+064B-0652,   /* Arabic diacritics */
+    U+0660-0669,   /* Arabic-Indic digits */
+    U+0670, U+067E, U+0686, U+0698, U+06AF,
+    U+0A, U+D, U+20-7E;  /* basic latin for numerals inside Persian copy */
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   Base layer
+   ─────────────────────────────────────────────────────────────────────── */
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1, "ss01" 1, "cv11" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Language-aware typography — SF Pro system stack for English, Vazirmatn
+     for Persian. Switching the html[lang] attribute updates fonts
+     immediately without remounting components. */
+  html[lang="en"] body,
+  html[lang="en"] {
+    font-family: var(--font-sans);
+  }
+  html[lang="fa"] body,
+  html[lang="fa"] {
+    font-family: var(--font-fa);
+    /* Persian reads better with slightly more line-height */
+    line-height: 1.85;
+  }
+  /* Legacy dir-based fallback for components that set dir without lang */
+  [dir="rtl"] {
+    font-family: var(--font-fa);
+  }
+
+  /* Refined focus rings — logical-property based, theme-aware */
+  :focus-visible {
+    @apply outline-none ring-2 ring-[var(--focus-ring)] ring-offset-2 ring-offset-background;
+  }
+
+  /* Selection — brand-tinted */
+  ::selection {
+    background: var(--accent-brand-soft);
+    color: var(--text-primary);
+  }
+
+  /* Headings inherit tighter letter-spacing for typographic hierarchy */
+  h1, h2, h3, h4, h5, h6 {
+    letter-spacing: -0.012em;
+  }
+  html[lang="fa"] h1,
+  html[lang="fa"] h2,
+  html[lang="fa"] h3,
+  html[lang="fa"] h4,
+  html[lang="fa"] h5,
+  html[lang="fa"] h6 {
+    letter-spacing: 0;  /* Persian doesn't use letter-spacing */
+  }
+}
+
+/* ───────────────────────────────────────────────────────────────────────
+   Utilities — design-system primitives
+   ─────────────────────────────────────────────────────────────────────── */
+@layer utilities {
+  /* Subtle architectural grid — used sparingly as a structural backdrop */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, var(--divider) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--divider) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+  .bg-grid-fine {
+    background-image:
+      linear-gradient(to right, var(--divider) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--divider) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+
+  /* Section rhythm — controlled vertical pacing */
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-28;
+  }
+  .section-padding-tight {
+    @apply py-12 md:py-16 lg:py-20;
+  }
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  /* Editorial narrow container for prose-heavy sections */
+  .container-prose {
+    @apply mx-auto w-full max-w-3xl px-4 sm:px-6;
+  }
+  /* Wide container for full-bleed visual sections */
+  .container-wide {
+    @apply mx-auto w-full max-w-[88rem] px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Mirror-safe transforms for directional icons */
+  .rtl-flip {
+    @apply rtl:-scale-x-100;
+  }
+
+  /* Text balance for headings, pretty for paragraphs */
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  /* Brand surface helpers — theme-aware brand backgrounds */
+  .bg-brand-surface {
+    background-color: var(--brand-deep);
+    color: var(--primary-foreground);
+  }
+  .text-brand {
+    color: var(--brand);
+  }
+  .text-accent-brand {
+    color: var(--accent-brand);
+  }
+  .border-accent-brand {
+    border-color: var(--accent-brand);
+  }
+
+  /* Decorative eyebrow label — small caps style with accent dot */
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em];
+    color: var(--accent-brand);
+  }
+  html[lang="fa"] .eyebrow {
+    letter-spacing: 0.08em;
+  }
+
+  /* Editorial divider with center accent */
+  .divider-accent {
+    position: relative;
+    height: 1px;
+    background: var(--divider);
+  }
+  .divider-accent::before {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    height: 1px;
+    width: 3rem;
+    background: var(--accent-brand);
+  }
+
+  /* Subtle hairline border that adapts to theme */
+  .border-hairline {
+    border-color: var(--divider);
+  }
+
+  /* Numeric mono — for technical labels / metrics */
+  .font-numeric {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.01em;
+  }
+  html[lang="fa"] .font-numeric {
+    font-family: var(--font-mono);
+  }
+
+  /* Theme transition — subtle, only on color properties, never layout */
+  .theme-transition,
+  .theme-transition * {
+    transition:
+      background-color 200ms ease,
+      border-color 200ms ease,
+      color 150ms ease,
+      fill 200ms ease,
+      stroke 200ms ease;
+  }
+}
+
+/* Respect prefers-reduced-motion — disable all non-essential motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .theme-transition,
+  .theme-transition * {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,678 @@
+{
+  "meta": {
+    "siteName": "SAFE DATA",
+    "defaultTitle": "SAFE DATA — Engineering Reliable Digital Infrastructure",
+    "titleTemplate": "%s | SAFE DATA",
+    "defaultDescription": "SAFE DATA designs, implements, and maintains enterprise IT infrastructure, secure networks, and custom software for businesses scaling their technology.",
+    "keywords": "IT infrastructure, network architecture, cybersecurity, software engineering, cloud infrastructure, server management, virtualization, enterprise software, web applications, mobile applications, IT consulting"
+  },
+  "brand": {
+    "name": "SAFE DATA",
+    "tagline": "Engineering Reliable Digital Infrastructure"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "servicesOverview": "Services Overview",
+    "exploreServices": "Explore Our Services",
+    "contactTeam": "Contact Our Team",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More",
+    "viewAllServices": "View All Services",
+    "mobileMenu": "Mobile navigation",
+    "megaMenu": {
+      "infrastructure": "IT Infrastructure & Systems",
+      "networking": "Networking & Cybersecurity",
+      "software": "Software Engineering",
+      "webMobile": "Web & Mobile Solutions"
+    }
+  },
+  "hero": {
+    "badge": "IT & ICT Solutions Partner",
+    "title": "Engineering Reliable Digital Infrastructure.",
+    "subtitle": "From intelligent IT infrastructure and secure networks to custom software and digital platforms, SAFE DATA helps businesses build, operate, and scale their technology.",
+    "primaryCta": "Explore Our Services",
+    "secondaryCta": "Contact Our Team",
+    "stats": {
+      "services": "Service domains",
+      "servicesValue": "12+",
+      "categories": "Practice areas",
+      "categoriesValue": "4",
+      "languages": "Bilingual delivery",
+      "languagesValue": "EN / FA",
+      "approach": "Engineering phases",
+      "approachValue": "5"
+    },
+    "console": {
+      "systemStatus": "SYSTEM_STATUS",
+      "operational": "OPERATIONAL",
+      "metricServers": "SERVERS",
+      "metricUptime": "UPTIME",
+      "metricThreats": "THREATS",
+      "metricAvgLoad": "AVG LOAD",
+      "nodePrefix": "NODE",
+      "securedTitle": "SECURED",
+      "securedSubtitle": "End-to-end encryption"
+    }
+  },
+  "servicesSection": {
+    "eyebrow": "What We Do",
+    "title": "End-to-End Technology Solutions",
+    "subtitle": "Four integrated practice areas that cover the full lifecycle of enterprise technology — from physical infrastructure to user-facing applications.",
+    "learnMore": "Learn More",
+    "viewAll": "View all services"
+  },
+  "whySection": {
+    "eyebrow": "Why SAFE DATA",
+    "title": "A technology partner built for serious workloads",
+    "subtitle": "We combine infrastructure engineering, security discipline, and software craftsmanship under one roof — so your systems stay reliable, your stack stays coherent, and your roadmap stays on track.",
+    "items": {
+      "endToEnd": {
+        "title": "End-to-End Technology Solutions",
+        "description": "From rack-and-stack infrastructure to custom applications, we own the full technology stack so you do not have to coordinate five vendors."
+      },
+      "securityFirst": {
+        "title": "Security-First Engineering",
+        "description": "Security is designed in from day one — network segmentation, access control, encrypted storage, and continuous monitoring — never bolted on."
+      },
+      "scalable": {
+        "title": "Scalable Architecture",
+        "description": "Systems designed for the load you have today and the growth you expect tomorrow, with virtualization, containerization, and cloud-native patterns."
+      },
+      "customized": {
+        "title": "Customized Business Solutions",
+        "description": "We adapt technology to your workflow — not the other way around. Every engagement starts with your business context, not a generic playbook."
+      },
+      "support": {
+        "title": "Reliable Technical Support",
+        "description": "Documented runbooks, proactive monitoring, and engineers who actually built the system. Support that resolves instead of escalates."
+      },
+      "integrated": {
+        "title": "Integrated Infrastructure & Software",
+        "description": "Infrastructure and software teams that share one engineering culture. The result: systems that are actually operable, not just deployable."
+      }
+    }
+  },
+  "approachSection": {
+    "eyebrow": "Our Approach",
+    "title": "A disciplined engineering process, not guesswork",
+    "subtitle": "Every engagement follows a clear, accountable process — from understanding your business context to operating the systems we ship.",
+    "phaseLabel": "Phase",
+    "steps": {
+      "discover": {
+        "title": "Discover",
+        "description": "We map your business goals, current stack, constraints, and risk tolerance before any technical decision is made."
+      },
+      "analyze": {
+        "title": "Analyze",
+        "description": "We audit existing infrastructure, networks, and code; identify gaps; and quantify trade-offs between options."
+      },
+      "design": {
+        "title": "Design",
+        "description": "We produce an engineering blueprint — architecture diagrams, capacity plans, security model, and rollout sequence."
+      },
+      "implement": {
+        "title": "Implement",
+        "description": "We build, configure, and integrate in controlled stages with rollback points and documentation at every step."
+      },
+      "optimize": {
+        "title": "Optimize & Support",
+        "description": "We monitor, tune, and operate what we ship — with runbooks, alerting, and continuous improvement built in."
+      }
+    }
+  },
+  "techSection": {
+    "eyebrow": "Technology Ecosystem",
+    "title": "A pragmatic, vendor-neutral stack",
+    "subtitle": "We work across open-source and enterprise technologies — choosing the right tool for the problem, not the one with the largest marketing budget.",
+    "categories": {
+      "infrastructure": "Infrastructure & Virtualization",
+      "networking": "Networking & Security",
+      "cloud": "Cloud & Platforms",
+      "data": "Data & Storage",
+      "development": "Development",
+      "mobile": "Mobile"
+    },
+    "disclaimer": "Technology names are referenced for capability description only and do not imply official partnerships."
+  },
+  "ctaSection": {
+    "eyebrow": "Let's Build Together",
+    "title": "Ready to discuss your technology requirements?",
+    "subtitle": "Tell us about your infrastructure, security, or software challenge. We will respond with a concrete next step — not a sales pitch.",
+    "primaryCta": "Start a Conversation",
+    "secondaryCta": "Browse Services"
+  },
+  "servicesPage": {
+    "title": "Services",
+    "subtitle": "Four practice areas covering infrastructure, networking, software, and applications — designed to work together or stand alone.",
+    "categories": {
+      "infrastructure": {
+        "name": "IT Infrastructure & Systems",
+        "description": "Server, storage, virtualization, cloud, and DevOps infrastructure engineered for reliability and scale."
+      },
+      "networking": {
+        "name": "Networking & Cybersecurity",
+        "description": "Network architecture, firewalling, VPN, monitoring, and security assessment for resilient operations."
+      },
+      "software": {
+        "name": "Software Engineering",
+        "description": "Custom software, enterprise applications, backend systems, APIs, and database architecture."
+      },
+      "webMobile": {
+        "name": "Web & Mobile Solutions",
+        "description": "Corporate websites, web applications, e-commerce, native and cross-platform mobile apps, and UI/UX design."
+      }
+    }
+  },
+  "serviceDetail": {
+    "labels": {
+      "overview": "Overview",
+      "challenges": "Business Challenges",
+      "solution": "Our Solution",
+      "capabilities": "Key Capabilities",
+      "process": "Implementation Process",
+      "related": "Related Services",
+      "cta": "Discuss This Service",
+      "phase": "Phase"
+    },
+    "process": {
+      "step1Title": "Discovery & Scoping",
+      "step1Desc": "We map your requirements, environment, and constraints before any technology choice is made.",
+      "step2Title": "Design & Validation",
+      "step2Desc": "We produce architecture, security, and capacity plans — validated against your business context.",
+      "step3Title": "Controlled Implementation",
+      "step3Desc": "We build in stages with rollback points, configuration management, and full documentation.",
+      "step4Title": "Verification & Handover",
+      "step4Desc": "We verify against acceptance criteria, document runbooks, and transfer operational knowledge.",
+      "step5Title": "Optimize & Support",
+      "step5Desc": "We monitor, tune, and operate the system with proactive improvement cycles."
+    },
+    "notFound": {
+      "title": "Service not found",
+      "description": "The service you are looking for does not exist or has been moved.",
+      "back": "Back to all services"
+    }
+  },
+  "aboutPage": {
+    "title": "About SAFE DATA",
+    "subtitle": "An engineering-led IT and ICT solutions partner for organizations that take their technology seriously.",
+    "intro": {
+      "title": "Who we are",
+      "body": "SAFE DATA is an IT and ICT solutions company focused on the design, implementation, and operation of complete technology ecosystems. We work across infrastructure, networking, security, and software — uniting disciplines that are usually split across multiple vendors under a single engineering culture. The result is systems that are coherent, operable, and built to last."
+    },
+    "sidebar": {
+      "category": "IT & ICT Solutions",
+      "focus": "Focus",
+      "focusValue": "Infrastructure · Security · Software",
+      "languages": "Languages",
+      "languagesValue": "EN · FA",
+      "practiceAreas": "Practice areas",
+      "practiceAreasValue": "4"
+    },
+    "mission": {
+      "title": "Mission",
+      "body": "To help organizations build, operate, and scale reliable technology infrastructure and software — engineered with security, maintainability, and business value at the center of every decision."
+    },
+    "vision": {
+      "title": "Vision",
+      "body": "To be a trusted engineering partner for enterprises navigating digital transformation — recognized for technical depth, honesty, and systems that hold up under real-world load."
+    },
+    "values": {
+      "title": "Core values",
+      "subtitle": "The principles that guide every engagement.",
+      "items": {
+        "engineeringRigor": {
+          "title": "Engineering Rigor",
+          "description": "Decisions are made from evidence and architecture, not from habit or hype."
+        },
+        "securityFirst": {
+          "title": "Security by Default",
+          "description": "Security is part of the design — never an afterthought or a checklist."
+        },
+        "honesty": {
+          "title": "Honest Communication",
+          "description": "We tell you what we would do with our own infrastructure — including what not to do."
+        },
+        "ownership": {
+          "title": "Operational Ownership",
+          "description": "We build systems we are willing to operate. Documentation and runbooks are part of the deliverable."
+        },
+        "pragmatism": {
+          "title": "Pragmatic Technology",
+          "description": "We choose tools based on the problem, not the marketing. Open-source where it fits, enterprise where it earns its keep."
+        },
+        "longTerm": {
+          "title": "Long-Term Thinking",
+          "description": "Systems should be operable in three years, not just impressive in a demo."
+        }
+      }
+    },
+    "philosophy": {
+      "title": "Engineering philosophy",
+      "body": "We believe that good infrastructure is invisible — it just works, day after day. That requires three things: deliberate architecture, disciplined implementation, and a culture that treats operations as a first-class engineering discipline. We document what we build, we monitor what we run, and we design every system to be operated by humans who did not build it. That is what makes infrastructure reliable, and it is the standard we hold ourselves to on every engagement."
+    },
+    "techApproach": {
+      "title": "Our approach to technology",
+      "body": "Technology choices are reversible; architecture is not. We start with the load profile, the security model, and the operational reality — and let those drive selection of products and tools. We avoid lock-in where it adds cost without value, and we embrace standards-based integration so that each component can be replaced as your business evolves."
+    }
+  },
+  "contactPage": {
+    "title": "Contact Our Team",
+    "subtitle": "Tell us about your project. We will respond with a concrete next step — typically within one business day.",
+    "form": {
+      "title": "Send us a message",
+      "fullName": "Full name",
+      "fullNamePlaceholder": "Your full name",
+      "company": "Company name",
+      "companyPlaceholder": "Company (optional)",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "phone": "Phone number",
+      "phonePlaceholder": "+98 ...",
+      "serviceCategory": "Service category",
+      "serviceCategoryPlaceholder": "Select a category",
+      "projectDescription": "Project description",
+      "projectDescriptionPlaceholder": "Briefly describe your goals, current stack, and timeline.",
+      "submit": "Send message",
+      "submitting": "Sending...",
+      "successTitle": "Message received",
+      "successDescription": "Thank you. Our team will review your request and respond within one business day.",
+      "sendAnother": "Send another message",
+      "errors": {
+        "fullNameMin": "Please enter your full name (at least 2 characters).",
+        "emailInvalid": "Please enter a valid email address.",
+        "phoneInvalid": "Please enter a valid phone number.",
+        "categoryRequired": "Please select a service category.",
+        "descriptionMin": "Please describe your project (at least 20 characters)."
+      },
+      "disclaimer": "This form is the frontend interface. Submission requires a backend endpoint to be configured (see .env.example)."
+    },
+    "info": {
+      "title": "Direct contact",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "addressLabel": "Office",
+      "hoursLabel": "Hours",
+      "hoursValue": "Sun–Thu, 9:00–18:00",
+      "socialLabel": "Follow us"
+    }
+  },
+  "footer": {
+    "about": "SAFE DATA is an IT & ICT solutions company engineering reliable digital infrastructure, secure networks, and custom software for businesses.",
+    "servicesTitle": "Services",
+    "companyTitle": "Company",
+    "contactTitle": "Contact",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "languageSwitcher": {
+    "label": "Language",
+    "en": "English",
+    "fa": "فارسی"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong.",
+    "back": "Back",
+    "close": "Close",
+    "scrollToTop": "Scroll to top"
+  },
+  "services": {
+    "items": {
+      "serverArchitecture": {
+        "title": "Server Architecture",
+        "shortDescription": "Design and sizing of reliable server platforms — from single-node deployments to multi-rack clusters.",
+        "overview": "Server architecture is the load-bearing layer underneath every business system. We design, size, and validate server platforms for the workloads they actually carry — accounting for peak load, failure domains, expansion, and operational cost. Every architecture decision is documented so the system can be operated, audited, and extended by engineers who did not build it.",
+        "challenges": "Many organizations operate server fleets that grew organically — different vendors, different generations, inconsistent firmware, and no clear capacity envelope. The result is unpredictable performance under load, hidden single points of failure, and silent underutilization that wastes budget.",
+        "solution": "We perform a workload assessment, produce a documented architecture (compute, memory, storage, network, redundancy), and validate sizing against realistic peak scenarios. We standardize on a small number of supported platforms per role and define firmware and BIOS baselines that are reproducible.",
+        "capabilities": {
+          "rack": "Rack, power, and cooling planning",
+          "capacity": "Capacity sizing against peak load",
+          "redundancy": "Redundancy and failure-domain mapping",
+          "firmware": "Firmware and BIOS baselines"
+        }
+      },
+      "serverAdministration": {
+        "title": "Linux & Windows Server Administration",
+        "shortDescription": "Configuration, hardening, patching, and operational management of Linux and Windows Server fleets.",
+        "overview": "Server administration is where engineering discipline meets daily reality. We administer Linux and Windows Server fleets with configuration management, security hardening, scheduled patching, and verified backups. We treat every server as a production asset — including its documentation, monitoring, and recovery plan.",
+        "challenges": "Unmanaged or ad-hoc server administration creates drift — configuration that differs across hosts, missing patches, ad-hoc user accounts, and no consistent baseline. Drift makes incidents harder to diagnose and recovery slower.",
+        "solution": "We apply a hardened baseline per OS role via configuration management (Ansible or PowerShell DSC), schedule patching windows aligned to your business calendar, and maintain a configuration registry so every host can be rebuilt from definitions.",
+        "capabilities": {
+          "linux": "Linux distribution hardening",
+          "windows": "Windows Server baseline and GPO",
+          "patching": "Scheduled patching windows",
+          "automation": "Configuration-as-code (Ansible, DSC)"
+        }
+      },
+      "virtualization": {
+        "title": "Virtualization",
+        "shortDescription": "Hypervisor deployment, VM lifecycle, migration, and resource governance for VMware, KVM, and Hyper-V.",
+        "overview": "Virtualization is the foundation of modern infrastructure efficiency. We deploy and operate hypervisor platforms, design VM templates, define resource policies, and migrate workloads between hosts and clusters with minimal disruption. Our focus is on consolidation without sacrificing performance or resilience.",
+        "challenges": "Virtualization sprawl — untracked VMs, over-provisioned resources, orphaned disks — quietly inflates cost and complicates recovery. Without governance, virtualization becomes a liability instead of an asset.",
+        "solution": "We establish VM lifecycle policies, right-size allocations based on observed metrics, implement snapshotting and replication strategies, and provide migration playbooks (P2V, V2V, cross-hypervisor) with documented rollback points.",
+        "capabilities": {
+          "vmware": "VMware vSphere / vCenter",
+          "kvm": "KVM / libvirt clusters",
+          "migration": "P2V, V2V, cross-hypervisor migration",
+          "snapshotting": "Snapshot and replication strategy"
+        }
+      },
+      "cloudInfrastructure": {
+        "title": "Cloud Infrastructure",
+        "shortDescription": "Public, private, and hybrid cloud architecture with cost governance and infrastructure-as-code.",
+        "overview": "Cloud infrastructure extends your data center into elastic, on-demand capacity. We design cloud architectures on AWS, Azure, and private clouds — defining account structure, networking, identity, cost controls, and deployment pipelines so the cloud behaves like infrastructure you actually own, not a billing surprise waiting to happen.",
+        "challenges": "Cloud adoption without governance leads to bill shock, opaque dependencies, and vendor lock-in. Many teams lift-and-shift workloads that then run inefficiently and cost more than the on-prem systems they replaced.",
+        "solution": "We implement infrastructure-as-code (Terraform / Pulumi), define cost budgets and alerting, design landing zones with proper network segmentation and IAM boundaries, and provide a migration path that prioritizes right-sizing over raw lift-and-shift.",
+        "capabilities": {
+          "iaas": "AWS / Azure landing zones",
+          "hybrid": "Hybrid cloud connectivity",
+          "cost": "Cost governance and budgets",
+          "iac": "Infrastructure-as-code (Terraform)"
+        }
+      },
+      "storageSolutions": {
+        "title": "Storage Solutions",
+        "shortDescription": "SAN, NAS, and object storage design with tiering, deduplication, and replication.",
+        "overview": "Storage is where performance, capacity, and cost intersect. We design storage platforms — block (SAN), file (NAS), and object — with tiering policies that move cold data off expensive media, deduplication and compression to stretch capacity, and replication to protect against site loss.",
+        "challenges": "Storage grows silently — until it does not, and then it fails loudly. Most organizations discover storage problems only when latency spikes or a volume fills. Tiering is rarely used; backups are rarely tested against real restore scenarios.",
+        "solution": "We design tiered storage architectures, implement capacity monitoring with predictive alerting, deploy replication for disaster recovery, and document recovery procedures that are tested quarterly.",
+        "capabilities": {
+          "san": "SAN design (iSCSI, FC)",
+          "nas": "NAS and file services",
+          "tiering": "Automated tiering policies",
+          "replication": "Synchronous and async replication"
+        }
+      },
+      "backupDisasterRecovery": {
+        "title": "Backup & Disaster Recovery",
+        "shortDescription": "Backup strategy, RPO/RTO design, recovery testing, and full DR runbooks.",
+        "overview": "Backups that have not been restored are aspirations, not backups. We design backup and disaster recovery programs with defined RPO and RTO targets, multi-tier retention, encrypted offsite copies, and — critically — scheduled restore testing so recovery is a practiced operation, not a hope.",
+        "challenges": "Backup systems fail silently — corrupted snapshots, expired credentials, unreachable offsite targets. Many organizations discover this only during an incident, when it is too late.",
+        "solution": "We implement the 3-2-1 backup rule (3 copies, 2 media, 1 offsite), define RPO/RTO per workload, automate restore tests, and produce DR runbooks with assigned owners and quarterly drill schedules.",
+        "capabilities": {
+          "321": "3-2-1 backup strategy",
+          "rpoRto": "RPO/RTO design per workload",
+          "testing": "Scheduled restore testing",
+          "restore": "Documented recovery runbooks"
+        }
+      },
+      "devopsInfrastructure": {
+        "title": "DevOps Infrastructure",
+        "shortDescription": "CI/CD pipelines, infrastructure-as-code, containerization, and observability stack.",
+        "overview": "DevOps infrastructure is what turns code into running systems safely and repeatedly. We build CI/CD pipelines, containerization platforms, infrastructure-as-code repositories, and observability stacks (logs, metrics, traces) so engineering teams can ship changes with confidence and operations can see what is actually happening.",
+        "challenges": "Most teams have a 'CI/CD pipeline' that is actually a deploy script with a green button. Promotions are manual, rollbacks are aspirational, and observability is whatever the on-call engineer can scrape together at 3am.",
+        "solution": "We build pipeline-driven delivery (build, test, scan, promote, deploy) with automatic rollback on health-check failure, infrastructure-as-code with policy gates, and a unified observability stack (Prometheus, Grafana, Loki, OpenTelemetry) wired to on-call alerting.",
+        "capabilities": {
+          "ci": "CI pipelines (build, test, scan)",
+          "cd": "CD with progressive delivery",
+          "iac": "Infrastructure-as-code repo",
+          "observability": "Observability stack (metrics, logs, traces)"
+        }
+      },
+      "networkDesign": {
+        "title": "Network Design",
+        "shortDescription": "End-to-end network architecture — topology, segmentation, capacity, and documentation.",
+        "overview": "Network design is the substrate of every digital service. We design end-to-end network architectures — topology, segmentation, addressing, routing, capacity, and security zones — for offices, data centers, and cloud environments. Every design is documented and operable, not just drawn.",
+        "challenges": "Networks that grew organically over years become opaque — no one knows which cable goes where, which VLANs are still in use, or why that one switch has 96% CPU at 2pm. Troubleshooting is archaeology.",
+        "solution": "We perform a network audit, design a target-state architecture with clear segmentation, addressing, and routing, produce as-built documentation, and provide a migration plan that minimizes operational disruption.",
+        "capabilities": {
+          "topology": "Topology and segmentation design",
+          "segmentation": "VLAN and subnet planning",
+          "capacity": "Capacity and bandwidth planning",
+          "documentation": "As-built documentation"
+        }
+      },
+      "lanWanArchitecture": {
+        "title": "LAN/WAN Architecture",
+        "shortDescription": "Core, distribution, and access layer design with routing and high availability.",
+        "overview": "LAN and WAN architecture define how traffic moves inside a site and between sites. We design hierarchical networks (core, distribution, access) with proper redundancy, routing protocols, and traffic engineering — sized for today and extensible for tomorrow.",
+        "challenges": "Flat networks are fast until they fail. Lack of hierarchy makes outage scoping impossible, and lack of redundancy means a single switch failure takes down a floor.",
+        "solution": "We design hierarchical LAN/WAN architectures with redundant core/distribution layers, proper routing protocol selection (OSPF, BGP), QoS policies, and documented failover behavior.",
+        "capabilities": {
+          "core": "Core layer design",
+          "distribution": "Distribution and aggregation",
+          "access": "Access layer and edge",
+          "routing": "Routing protocols (OSPF, BGP)"
+        }
+      },
+      "firewallConfiguration": {
+        "title": "Firewall Configuration",
+        "shortDescription": "Next-gen firewall deployment, policy design, IDS/IPS, and high availability.",
+        "overview": "Firewalls are the controlled perimeter of your network. We deploy and configure next-generation firewalls with explicit allow-list policies, intrusion detection and prevention, application-aware filtering, and high-availability pairs so a single appliance failure does not become a security incident.",
+        "challenges": "Firewalls configured with 'allow any to any' are not firewalls. Many organizations inherit permissive rulesets from predecessors and never prune them, leaving the perimeter effectively open.",
+        "solution": "We audit existing rules, design a least-privilege policy model, deploy IDS/IPS with tuned signatures, and configure HA pairs with synchronized state. We document every rule with a business justification.",
+        "capabilities": {
+          "policies": "Least-privilege policy design",
+          "idsIps": "IDS/IPS deployment and tuning",
+          "inspection": "Deep packet inspection",
+          "ha": "High-availability pairs"
+        }
+      },
+      "vpnSolutions": {
+        "title": "VPN Solutions",
+        "shortDescription": "Site-to-site, remote access, and zero-trust VPN with strong encryption.",
+        "overview": "VPNs extend your network securely across untrusted transport. We design site-to-site VPNs for office-to-office and office-to-cloud connectivity, remote-access VPNs for distributed teams, and zero-trust architectures that replace flat network access with per-session authorization.",
+        "challenges": "Legacy VPN architectures grant broad network access on a single authentication. Once a laptop is compromised, the entire network is reachable. This is the opposite of secure.",
+        "solution": "We deploy VPN solutions with strong encryption (WireGuard, IPsec, modern TLS), implement MFA at the gateway, segment access per user role, and provide a migration path to zero-trust architecture where appropriate.",
+        "capabilities": {
+          "siteToSite": "Site-to-site VPN (IPsec, WireGuard)",
+          "remote": "Remote-access VPN with MFA",
+          "zeroTrust": "Zero-trust access architecture",
+          "encryption": "Strong encryption and key rotation"
+        }
+      },
+      "networkMonitoring": {
+        "title": "Network Monitoring",
+        "shortDescription": "Metrics collection, alerting, uptime dashboards, and latency baselining.",
+        "overview": "You cannot operate what you cannot see. We deploy network monitoring stacks that collect metrics (bandwidth, latency, packet loss, error rates), raise alerts on anomalies, and produce dashboards that show the network as it actually behaves — not as it is assumed to.",
+        "challenges": "Most networks have SNMP polling that nobody looks at and ping scripts that email a mailbox nobody monitors. Outages are noticed when a user complains — the worst possible detection system.",
+        "solution": "We deploy a unified monitoring stack (Prometheus, Grafana, SNMP exporters, synthetic probes), define SLO-based alerting with escalation paths, and produce operational dashboards that cover availability, performance, and capacity trends.",
+        "capabilities": {
+          "metrics": "Metrics collection (SNMP, flow, probes)",
+          "alerting": "SLO-based alerting and escalation",
+          "uptime": "Uptime and availability dashboards",
+          "dashboards": "Capacity and latency baselines"
+        }
+      },
+      "securityAssessment": {
+        "title": "Security Assessment",
+        "shortDescription": "Audit, vulnerability scan, penetration test, and prioritized remediation report.",
+        "overview": "Security assessment is the diagnostic phase of a security program. We perform audits against recognized frameworks (CIS, ISO 27001, NIST), vulnerability scans, and penetration tests — then deliver a prioritized report that turns findings into engineering work, not a 300-page PDF nobody reads.",
+        "challenges": "Security without assessment is faith. Many organizations collect CVE feeds but never translate them into a prioritized, business-aware remediation plan. Critical findings sit in spreadsheets until exploited.",
+        "solution": "We perform audit + scan + test in a single engagement, map findings to business risk, and produce a remediation backlog with effort estimates and clear ownership. We re-test after fixes to confirm closure.",
+        "capabilities": {
+          "audit": "Control audit (CIS, ISO 27001)",
+          "vulnerability": "Vulnerability scanning",
+          "penTest": "Penetration testing",
+          "report": "Prioritized remediation report"
+        }
+      },
+      "accessControl": {
+        "title": "Access Control",
+        "shortDescription": "RBAC, MFA, SSO, and audit logging for identity and access governance.",
+        "overview": "Access control decides who can do what, where, and when. We design role-based access control models, deploy multi-factor authentication at sensitive boundaries, implement single sign-on to reduce password sprawl, and produce audit logs that actually answer 'who did this and when'.",
+        "challenges": "Identity sprawl — separate accounts for every system, shared admin passwords, no MFA on critical assets — is the single largest preventable cause of breaches. Yet access reviews are rarely performed.",
+        "solution": "We design RBAC with clear role definitions, deploy SSO (SAML, OIDC) across enterprise apps, enforce MFA for privileged access, and produce quarterly access review reports with attestation.",
+        "capabilities": {
+          "rbac": "Role-based access control design",
+          "mfa": "Multi-factor enforcement",
+          "sso": "Single sign-on (SAML, OIDC)",
+          "auditLog": "Audit logging and access review"
+        }
+      },
+      "customSoftwareDevelopment": {
+        "title": "Custom Software Development",
+        "shortDescription": "End-to-end custom software — discovery, architecture, engineering, delivery.",
+        "overview": "Custom software is justified when off-the-shelf products do not fit your workflow or your competitive advantage. We build custom systems with a disciplined lifecycle: discovery, architecture, engineering, delivery. The deliverable is working software — and the engineering context to operate and extend it.",
+        "challenges": "Custom software projects fail when discovery is skipped, architecture is improvised, and 'done' is undefined. The result is a system nobody can maintain.",
+        "solution": "We run a structured engagement: discovery workshops, written architecture document, incremental delivery with demos, and a handover that includes documentation, test coverage, and operational runbooks.",
+        "capabilities": {
+          "discovery": "Discovery and requirements engineering",
+          "architecture": "Architecture document (C4 model)",
+          "engineering": "Engineering with test coverage",
+          "delivery": "Incremental delivery and handover"
+        }
+      },
+      "enterpriseApplications": {
+        "title": "Enterprise Applications",
+        "shortDescription": "ERP, CRM, workflow automation, and reporting systems for the enterprise.",
+        "overview": "Enterprise applications run the operational backbone of the business. We design, integrate, and extend ERP, CRM, workflow automation, and reporting systems — with attention to data model, integration points, and the user experience of employees who depend on these tools daily.",
+        "challenges": "Enterprise applications often become 'second databases' — fragmented, manually reconciled, and bypassed by users who build shadow spreadsheets. The system stops being the source of truth.",
+        "solution": "We map the data model, integrate authoritative sources via APIs, automate workflows that move data instead of humans, and produce reporting that reflects a single source of truth.",
+        "capabilities": {
+          "erp": "ERP design and integration",
+          "crm": "CRM workflows and pipelines",
+          "workflow": "Workflow automation engines",
+          "reporting": "Reporting and analytics"
+        }
+      },
+      "backendDevelopment": {
+        "title": "Backend Development",
+        "shortDescription": "Service-oriented backends — APIs, business logic, caching, and queues.",
+        "overview": "The backend is where business logic actually lives. We build service-oriented backends with clear API contracts, separation between transport and domain logic, caching for read-heavy paths, and asynchronous queues for long-running work. Backends that are observable, testable, and operable.",
+        "challenges": "Backends that mix transport, persistence, and business logic in one layer become unmaintainable. Changes have unpredictable blast radius. Performance tuning is guesswork.",
+        "solution": "We design services with explicit contracts, separate domain logic from transport, implement caching and queues where the workload justifies them, and ship with health checks and metrics from day one.",
+        "capabilities": {
+          "apis": "API contracts (OpenAPI)",
+          "services": "Service-oriented architecture",
+          "caching": "Caching strategy (Redis)",
+          "queues": "Asynchronous queues"
+        }
+      },
+      "apiDevelopment": {
+        "title": "API Development",
+        "shortDescription": "REST and GraphQL APIs with authentication, versioning, and documentation.",
+        "overview": "APIs are the contract between systems. We design and build REST and GraphQL APIs with explicit schemas, authentication, versioning, rate limiting, and documentation that developers can actually use. APIs designed as products, not afterthoughts.",
+        "challenges": "Undocumented APIs become integration debt. Consumers reverse-engineer behavior, version changes break clients silently, and security is enforced inconsistently across endpoints.",
+        "solution": "We define APIs as OpenAPI specifications first, generate server stubs and client SDKs from them, implement consistent authentication and rate limiting, and publish documentation that stays in sync with the implementation.",
+        "capabilities": {
+          "rest": "REST API design",
+          "graphql": "GraphQL schemas and resolvers",
+          "auth": "Authentication (OAuth2, JWT)",
+          "versioning": "Versioning and deprecation"
+        }
+      },
+      "databaseArchitecture": {
+        "title": "Database Architecture",
+        "shortDescription": "Data modeling, indexing, sharding, and migration strategy for relational and NoSQL.",
+        "overview": "Database architecture decides what your application can do at scale. We design data models, indexing strategies, sharding schemes, and migration paths — for PostgreSQL, MySQL, MongoDB, and Redis — so the database supports the application's load profile, not the other way around.",
+        "challenges": "Databases evolve through migrations that nobody documented. Indexes are missing on hot paths. The schema represents five years of organic growth, and the query planner knows things the team has forgotten.",
+        "solution": "We document the existing schema, design indexes against actual query patterns, plan a sharding or read-replica strategy where the load justifies it, and produce migration runbooks with backward-compatible rollout.",
+        "capabilities": {
+          "modeling": "Relational and document modeling",
+          "indexing": "Index strategy against queries",
+          "sharding": "Sharding and replication",
+          "migration": "Backward-compatible migrations"
+        }
+      },
+      "systemIntegration": {
+        "title": "System Integration",
+        "shortDescription": "Middleware, ETL, webhooks, and monitoring across heterogeneous systems.",
+        "overview": "System integration is what makes a stack of separate products behave like one platform. We design middleware, ETL pipelines, webhook bridges, and integration monitoring — so data flows reliably between systems that were never designed to talk to each other.",
+        "challenges": "Integration is where most 'system problems' actually live. Cron jobs that fail silently, batch scripts that duplicate records, vendor APIs that change without notice — these are integration failures, not application bugs.",
+        "solution": "We design integration patterns appropriate to the workload (sync vs async, push vs pull), implement retry and dead-letter handling, and produce monitoring that surfaces integration failures before users notice them.",
+        "capabilities": {
+          "middleware": "Middleware and message brokers",
+          "etl": "ETL pipelines",
+          "webhooks": "Webhook bridges",
+          "monitoring": "Integration monitoring"
+        }
+      },
+      "corporateWebsites": {
+        "title": "Corporate Websites",
+        "shortDescription": "CMS-driven, SEO-optimized, performant, and multilingual corporate websites.",
+        "overview": "A corporate website is the public face of the business. We build CMS-driven, SEO-optimized, performant, and multilingual websites that load fast, rank well, and are maintainable by content teams without engineering intervention for every edit.",
+        "challenges": "Most corporate websites become engineering bottlenecks — every copy change requires a developer, every page rebuilds the world, and SEO is an afterthought bolted on at launch.",
+        "solution": "We build with modern frameworks (Next.js, etc.), structure content for SEO from day one, achieve sub-second loads, and integrate a CMS so content teams can ship without engineering.",
+        "capabilities": {
+          "cms": "CMS-driven content model",
+          "seo": "SEO structure and metadata",
+          "performance": "Sub-second load performance",
+          "i18n": "Multilingual and RTL support"
+        }
+      },
+      "webApplications": {
+        "title": "Web Applications",
+        "shortDescription": "SPA and SSR web apps with authentication, real-time updates, and analytics.",
+        "overview": "Web applications are interactive systems delivered through the browser. We build single-page and server-rendered applications with authentication, real-time updates where useful, and analytics that tell you what users actually do — not just what they clicked.",
+        "challenges": "Web apps without analytics are guesswork. Apps without auth models are liabilities. Apps without performance budgets become slow in production even when they felt fast in development.",
+        "solution": "We design the auth model and state management upfront, implement SSR where it improves UX or SEO, wire in analytics that respect privacy, and ship with performance budgets enforced in CI.",
+        "capabilities": {
+          "spa": "Single-page application architecture",
+          "ssr": "Server-side rendering",
+          "auth": "Authentication and session management",
+          "analytics": "Privacy-respecting analytics"
+        }
+      },
+      "ecommercePlatforms": {
+        "title": "E-commerce Platforms",
+        "shortDescription": "Catalog, payments, checkout, and inventory for online commerce.",
+        "overview": "E-commerce platforms are where revenue meets technology. We build catalog, payments, checkout, and inventory systems — designed for transactional integrity, fraud-resistant checkout, and operational reporting that finance teams trust.",
+        "challenges": "E-commerce systems fail at the seams — payment provider changes, inventory drifts, checkout flow loses users, and finance cannot reconcile. Each failure costs revenue directly.",
+        "solution": "We design idempotent payment flows, real-time inventory sync, checkout UX optimized against real funnel data, and reconciliation reports that match finance expectations to the cent.",
+        "capabilities": {
+          "catalog": "Catalog and product modeling",
+          "payments": "Payment gateway integration",
+          "checkout": "Checkout UX and fraud controls",
+          "inventory": "Real-time inventory sync"
+        }
+      },
+      "androidApplications": {
+        "title": "Android Applications",
+        "shortDescription": "Native Android apps in Kotlin with offline support and store distribution.",
+        "overview": "Android is the world's most widely deployed platform. We build native Android applications in Kotlin — with proper lifecycle management, offline-first patterns where connectivity is unreliable, and Play Store distribution handled end-to-end.",
+        "challenges": "Cross-platform shortcuts often leave Android users with a second-class experience — slow startup, janky scrolling, and lifecycle bugs that lose user state. Native Android deserves native engineering.",
+        "solution": "We engineer native Android with proper architecture (MVVM or MVI), measure startup time and frame rate as first-class metrics, implement offline sync where the use case demands it, and handle Play Store rollout including staged rollout.",
+        "capabilities": {
+          "native": "Native Android (Kotlin)",
+          "kotlin": "Modern Kotlin coroutines/Flow",
+          "offline": "Offline-first sync patterns",
+          "distribution": "Play Store rollout"
+        }
+      },
+      "iosApplications": {
+        "title": "iOS Applications",
+        "shortDescription": "Native iOS apps in Swift with App Store distribution and offline support.",
+        "overview": "iOS users expect polish. We build native iOS applications in Swift — with proper state management, lifecycle correctness, App Store submission handled end-to-end, and offline behavior that respects the realities of mobile connectivity.",
+        "challenges": "iOS apps rejected at review, or shipped with battery-draining bugs, damage brand and revenue. The platform rewards engineering attention to detail.",
+        "solution": "We engineer native iOS with proper architecture, measure battery and network impact as core metrics, implement offline sync where the use case demands, and handle App Store submission including TestFlight beta distribution.",
+        "capabilities": {
+          "native": "Native iOS (Swift)",
+          "swift": "SwiftUI / UIKit",
+          "appStore": "App Store submission",
+          "distribution": "TestFlight beta distribution"
+        }
+      },
+      "crossPlatformDevelopment": {
+        "title": "Cross-platform Development",
+        "shortDescription": "Flutter and React Native apps with shared codebase and unified release.",
+        "overview": "Cross-platform development makes sense when one team must ship to both iOS and Android on a constrained budget. We build Flutter and React Native applications with a shared codebase, platform-aware UX where it matters, and a unified release pipeline so both stores ship in lockstep.",
+        "challenges": "Cross-platform projects fail when they pretend platform differences do not exist. UX patterns, native APIs, and performance characteristics differ — ignoring this produces an app that feels wrong on both platforms.",
+        "solution": "We share business logic across platforms, design platform-aware UI layers, isolate native module access behind clear interfaces, and ship both stores from one release pipeline with platform-specific signing.",
+        "capabilities": {
+          "flutter": "Flutter (Dart)",
+          "rn": "React Native",
+          "shared": "Shared business logic",
+          "release": "Unified release pipeline"
+        }
+      },
+      "uiUxDesign": {
+        "title": "UI/UX Design",
+        "shortDescription": "User research, wireframes, prototypes, and design systems.",
+        "overview": "UI/UX design is engineering for humans. We conduct user research, produce wireframes and prototypes, and build design systems — so the product is usable, accessible, and consistent across surfaces. Design decisions are evidence-based, not aesthetic preferences.",
+        "challenges": "Design that skips research ships opinions. Design that skips prototyping ships surprises. Both produce products users cannot or will not use.",
+        "solution": "We start with user research (interviews, analytics, task analysis), produce wireframes and clickable prototypes, validate with usability tests, and codify the result in a design system that engineering can implement consistently.",
+        "capabilities": {
+          "research": "User research and task analysis",
+          "wireframes": "Wireframes and information architecture",
+          "prototypes": "Interactive prototypes",
+          "designSystem": "Design system and tokens"
+        }
+      }
+    }
+  }
+}
